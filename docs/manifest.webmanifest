@@ -1,0 +1,14 @@
+{
+  "name": "AI Dagelijks",
+  "short_name": "AI Dagelijks",
+  "description": "Het AI-nieuws van de dag, elke ochtend vers.",
+  "lang": "nl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0c0f",
+  "theme_color": "#0b0c0f",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
