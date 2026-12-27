@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27T19:21:17.492932Z",
+ "generatedAt": "2026-12-27T19:22:26.923532Z",
  "edition": "2026-12-27",
  "stats": {
-  "items": 121,
+  "items": 118,
   "sources": 13,
   "feedsOk": 13,
   "feedsTotal": 13
@@ -81,7 +81,7 @@
    "name": "Ars Technica",
    "status": "ok",
    "count": 7,
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "id": "technologyreview",
@@ -102,7 +102,7 @@
    "name": "The Decoder",
    "status": "ok",
    "count": 10,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "marktechpost",
@@ -136,14 +136,14 @@
    "id": "bing-nl",
    "name": "Bing Nieuws NL",
    "status": "ok",
-   "count": 11,
+   "count": 12,
    "seconds": 0.7
   },
   {
    "id": "bing-en",
    "name": "Bing News",
    "status": "ok",
-   "count": 19,
+   "count": 15,
    "seconds": 1.0
   },
   {
@@ -151,7 +151,7 @@
    "name": "Hacker News",
    "status": "ok",
    "count": 18,
-   "seconds": 11.8
+   "seconds": 2.1
   }
  ],
  "items": [
@@ -179,7 +179,7 @@
    "publishedAt": "2026-12-27T17:00:00Z",
    "language": "en",
    "image": null,
-   "score": 24.71
+   "score": 24.7
   },
   {
    "id": "0f101249020f",
@@ -192,7 +192,7 @@
    "publishedAt": "2026-12-27T15:09:44Z",
    "language": "en",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_networks_humor.png",
-   "score": 25.18
+   "score": 25.17
   },
   {
    "id": "04d20d947ae9",
@@ -218,22 +218,9 @@
    "publishedAt": "2026-12-27T13:29:24Z",
    "language": "en",
    "image": null,
-   "score": 24.27,
-   "points": 239,
+   "score": 24.26,
+   "points": 240,
    "comments": 169
-  },
-  {
-   "id": "6a84b92c6295",
-   "title": "Is Anthropic Stock a Buy Before 2027?",
-   "url": "https://fool.com/investing/2026/12/27/is-anthropic-stock-a-buy-before-2027",
-   "source": "The Motley Fool",
-   "sourceId": "bing-en",
-   "category": "Bedrijven",
-   "summary": "That's why the average Wall Street analyst expects Anthropic's growth to slow significantly, though the company should still generate around $134 billion in revenue in 2027, up about 148% year over ...",
-   "publishedAt": "2026-12-27T11:07:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.BQpbIkTNYXMAl44JEiX63Q&pid=News",
-   "score": 19.97
   },
   {
    "id": "9043b650b17f",
@@ -246,7 +233,7 @@
    "publishedAt": "2026-12-27T11:00:00Z",
    "language": "en",
    "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
-   "score": 22.96
+   "score": 22.95
   },
   {
    "id": "82afe1310ced",
@@ -272,7 +259,7 @@
    "publishedAt": "2026-12-27T10:45:24Z",
    "language": "en",
    "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
-   "score": 24.03
+   "score": 24.02
   },
   {
    "id": "19df4dd35ca0",
@@ -338,7 +325,7 @@
    "language": "en",
    "image": null,
    "score": 24.04,
-   "points": 417,
+   "points": 418,
    "comments": 225
   },
   {
@@ -355,17 +342,17 @@
    "score": 20.59
   },
   {
-   "id": "650ccc927d74",
-   "title": "Anthropic CEO Dario Amodei asks Claude AI 'Am I doing the right thing?' before major business decisions",
-   "url": "https://msn.com/en-in/news/world/anthropic-ceo-dario-amodei-asks-claude-ai-am-i-doing-the-right-thing-before-major-business-decisions/ar-AA2kpp0Q",
-   "source": "Hindustan Times",
+   "id": "9fad92f17090",
+   "title": "1 artificial intelligence (AI) stock that could be worth more than Nvidia 5 years from now",
+   "url": "https://msn.com/en-us/news/other/1-artificial-intelligence-ai-stock-that-could-be-worth-more-than-nvidia-5-years-from-now/ar-AA2kpKlY",
+   "source": "The Motley Fool",
    "sourceId": "bing-en",
-   "category": "Producten",
-   "summary": "Anthropic CEO Dario Amodei reveals how he uses Claude AI for major business decisions, asking the chatbot if he is making the right choice.",
-   "publishedAt": "2026-12-27T06:04:45Z",
+   "category": "Samenleving",
+   "summary": "Space Exploration Technologies' rockets get the attention, but its AI computing business is where the growth is.",
+   "publishedAt": "2026-12-27T06:02:01Z",
    "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.suO_62YsR8MCfodV0Gxv7w&pid=News",
-   "score": 19.34
+   "image": "https://www.bing.com/th?id=ONUT.1oIXk49t7eGP-6GQOaPzsA&pid=News",
+   "score": 19.83
   },
   {
    "id": "72daf68d671b",
@@ -381,19 +368,6 @@
    "score": 19.33
   },
   {
-   "id": "73b3b05399e7",
-   "title": "Anthropic Employee Says That Claude ‘Should Be Allowed To Kill In Some Circumstances’",
-   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-   "source": "Kotaku",
-   "sourceId": "bing-en",
-   "category": "Producten",
-   "summary": "While much of the world looks ahead at the coming year, bracing for potential new legislation around AI and the mountain of cyber security work ahead, Michael Graczyk’s concerns are elsewhere. Listed ...",
-   "publishedAt": "2026-12-27T05:47:00Z",
-   "language": "en",
-   "image": null,
-   "score": 19.3
-  },
-  {
    "id": "8ff0e2cc2de2",
    "title": "Meet Orion: A New Superhuman Optimization Software",
    "url": "https://marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel",
@@ -404,7 +378,7 @@
    "publishedAt": "2026-12-27T05:43:54Z",
    "language": "en",
    "image": null,
-   "score": 20.2
+   "score": 20.19
   },
   {
    "id": "f89281e19a49",
@@ -422,17 +396,17 @@
    "comments": 62
   },
   {
-   "id": "5ac06a8251bb",
-   "title": "Some Chinese developers adopt 'No Claude' licence to lock Anthropic out of AI models",
-   "url": "https://msn.com/en-xl/technology/artificial-intelligence/some-chinese-developers-adopt-no-claude-licence-to-lock-anthropic-out-of-ai-models/ar-AA2kpqBq",
-   "source": "South China Morning Post",
+   "id": "2abda555c03f",
+   "title": "How Anthropic CEO Dario Amodei uses Claude to make company decisions",
+   "url": "https://msn.com/en-us/news/other/how-anthropic-ceo-dario-amodei-uses-claude-to-make-company-decisions/ar-AA2kpQjX",
+   "source": "Insider",
    "sourceId": "bing-en",
-   "category": "Producten",
-   "summary": "The MIT + No Claude licence denies Anthropic permission to use the licensed materials for purposes including model training and evaluation Some Chinese technology developers, including an artificial ...",
-   "publishedAt": "2026-12-27T00:59:17Z",
+   "category": "Bedrijven",
+   "summary": "\"It helps me to see through my own biases, the things I might miss because I'm looking through a cloudy lens,\" Anthropic CEO Dario Amodei said.",
+   "publishedAt": "2026-12-27T03:14:01Z",
    "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.Eryby-9ORdvVOF6VMkn_bA&pid=News",
-   "score": 18.7
+   "image": "https://www.bing.com/th?id=ONUT.MeVb1KEmBPbQmX0mqJbPFQ&pid=News",
+   "score": 18.98
   },
   {
    "id": "b390a4c19891",
@@ -458,7 +432,7 @@
    "publishedAt": "2026-12-26T23:38:35Z",
    "language": "en",
    "image": null,
-   "score": 22.3,
+   "score": 22.29,
    "points": 134,
    "comments": 73
   },
@@ -528,7 +502,7 @@
    "language": "en",
    "image": null,
    "score": 24.0,
-   "points": 269,
+   "points": 270,
    "comments": 147
   },
   {
@@ -610,19 +584,6 @@
    "score": 18.93
   },
   {
-   "id": "7cf8bd5d1619",
-   "title": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
-   "url": "https://fool.com/investing/2026/12/26/berkshire-hathaway-owns-35-stocks-only-1-is-a-big-bet-on-artificial-intelligence-ai",
-   "source": "The Motley Fool",
-   "sourceId": "bing-en",
-   "category": "Samenleving",
-   "summary": "Berkshire owns 35 stocks, spread across consumer brands, banks, insurers, energy, homebuilders, and an airline. Apple, American Express, Coca-Cola, Bank of America, and Alphabet account for about 70% ...",
-   "publishedAt": "2026-12-26T07:15:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.-7nMyirzXNAJvoDJYBGGPw&pid=News",
-   "score": 15.79
-  },
-  {
    "id": "217bb10610cd",
    "title": "What Do Anthropic (ANT) Claude Upgrades Mean For Safety And Enterprise AI?",
    "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-claude-upgrades-mean-130907493.html",
@@ -659,7 +620,7 @@
    "publishedAt": "2026-12-26T02:46:00Z",
    "language": "nl",
    "image": "https://www.bing.com/th?id=ONUT.Jf1WkrjgrqPdcvy259ThyQ&pid=News",
-   "score": 15.23
+   "score": 15.22
   },
   {
    "id": "c29ce0efef08",
@@ -700,7 +661,7 @@
    "publishedAt": "2026-12-25T17:35:19Z",
    "language": "en",
    "image": null,
-   "score": 18.11,
+   "score": 18.1,
    "points": 81,
    "comments": 9
   },
@@ -718,19 +679,6 @@
    "score": 14.65
   },
   {
-   "id": "fd7133793966",
-   "title": "Artificial Intelligence",
-   "url": "https://wsj.com/tech/ai",
-   "source": "The Wall Street Journal",
-   "sourceId": "bing-en",
-   "category": "Samenleving",
-   "summary": "Read Artificial Intelligence on The Wall Street Journal ...",
-   "publishedAt": "2026-12-25T16:01:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.XbvQn4Ei1XJgulj0ZTT5dQ&pid=News",
-   "score": 15.08
-  },
-  {
    "id": "2f7888b38015",
    "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
@@ -741,7 +689,7 @@
    "publishedAt": "2026-12-25T14:59:14Z",
    "language": "en",
    "image": null,
-   "score": 17.73,
+   "score": 17.72,
    "points": 76,
    "comments": 14
   },
@@ -808,7 +756,7 @@
    "publishedAt": "2026-12-25T05:10:00Z",
    "language": "nl",
    "image": "https://www.bing.com/th?id=ONUT.pwqzm5amRNd24ESeKxxzeA&pid=News",
-   "score": 13.43
+   "score": 13.42
   },
   {
    "id": "b96af016911a",
@@ -835,6 +783,32 @@
    "language": "nl",
    "image": "https://www.bing.com/th?id=ONUT.ejH5kiPLfu-VIh_hdtUHHQ&pid=News",
    "score": 13.66
+  },
+  {
+   "id": "471f49ec307f",
+   "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street",
+   "url": "https://msn.com/en-us/news/other/2-artificial-intelligence-ai-stocks-with-over-50-upside-according-to-wall-street/ar-AA2kjOQm",
+   "source": "The Motley Fool",
+   "sourceId": "bing-en",
+   "category": "Bedrijven",
+   "summary": "Despite the recent sell-off in the stock market, analysts are bullish on several AI stocks.",
+   "publishedAt": "2026-12-25T03:09:02Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.P5Mn7RATA_boI0sMBqszTQ&pid=News",
+   "score": 11.07
+  },
+  {
+   "id": "1461d1206141",
+   "title": "Who’s Who in ‘Artificial’: A Guide to the Characters",
+   "url": "https://nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+   "source": "The New York Times",
+   "sourceId": "bing-en",
+   "category": "Samenleving",
+   "summary": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
+   "publishedAt": "2026-12-25T02:00:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.sH9rLmAimkBHCJVB9-jIuA&pid=News",
+   "score": 13.03
   },
   {
    "id": "95c68ee57018",
@@ -875,7 +849,7 @@
    "publishedAt": "2026-12-24T20:02:13Z",
    "language": "en",
    "image": null,
-   "score": 20.39,
+   "score": 20.38,
    "points": 529,
    "comments": 233
   },
@@ -890,7 +864,7 @@
    "publishedAt": "2026-12-24T18:59:54Z",
    "language": "en",
    "image": null,
-   "score": 14.96
+   "score": 14.95
   },
   {
    "id": "f6a442d7bca9",
@@ -903,7 +877,7 @@
    "publishedAt": "2026-12-24T18:59:52Z",
    "language": "en",
    "image": null,
-   "score": 14.66
+   "score": 14.65
   },
   {
    "id": "f5eb9c710f37",
@@ -968,7 +942,7 @@
    "publishedAt": "2026-12-24T18:55:17Z",
    "language": "en",
    "image": null,
-   "score": 13.15
+   "score": 13.14
   },
   {
    "id": "185fd6af3d61",
@@ -1059,7 +1033,7 @@
    "publishedAt": "2026-12-24T18:21:59Z",
    "language": "en",
    "image": null,
-   "score": 11.88
+   "score": 11.87
   },
   {
    "id": "3ad6bb068d61",
@@ -1116,19 +1090,6 @@
    "score": 14.08
   },
   {
-   "id": "c076db483800",
-   "title": "Artificial General Intelligence (AGI)",
-   "url": "https://forbes.com/digital-assets/assets/artificial-general-intelligence-agi",
-   "source": "Forbes",
-   "sourceId": "bing-en",
-   "category": "Samenleving",
-   "summary": "Artificial General Intelligence is a global digital currency exchange offering cryptocurrency trading, advanced tools, and staking options for beginners and experts alike. Read more about this ...",
-   "publishedAt": "2026-12-24T16:00:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.42n6AGnNRYVgr_rP9g5Q6w&pid=News",
-   "score": 11.78
-  },
-  {
    "id": "030bc2c4c896",
    "title": "Popular to-do app Things now works with ChatGPT and Claude",
    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
@@ -1139,7 +1100,7 @@
    "publishedAt": "2026-12-24T15:00:00Z",
    "language": "en",
    "image": null,
-   "score": 16.16
+   "score": 16.15
   },
   {
    "id": "ace61d1eba97",
@@ -1181,6 +1142,19 @@
    "score": 19.18,
    "points": 360,
    "comments": 224
+  },
+  {
+   "id": "ee9268ce7419",
+   "title": "OpenAI hervat tests met 'eigenzinnige' AI onder toezicht",
+   "url": "https://msn.com/nl-nl/nieuws/overig/openai-hervat-tests-met-eigenzinnige-ai-onder-toezicht/ar-AA2kjjyv",
+   "source": "it insights",
+   "sourceId": "bing-nl",
+   "category": "Onderzoek",
+   "summary": "OpenAI hervat tests met experimentele AI onder strenger toezicht Kunstmatige-intelligentie-ontwikkelaar OpenAI heeft het interne gebruik van een geavanceerd experimenteel AI-model hervat. De testfase ...",
+   "publishedAt": "2026-12-24T12:05:18Z",
+   "language": "nl",
+   "image": "https://www.bing.com/th?id=ONUT.zyPq7Rc_BvNrsLsfaZY3YA&pid=News",
+   "score": 11.09
   },
   {
    "id": "1d5c685be1a2",
@@ -1234,7 +1208,7 @@
    "publishedAt": "2026-12-24T11:00:00Z",
    "language": "en",
    "image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
-   "score": 12.76
+   "score": 12.75
   },
   {
    "id": "afbd6a4a8248",
@@ -1247,7 +1221,7 @@
    "publishedAt": "2026-12-24T11:00:00Z",
    "language": "en",
    "image": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg",
-   "score": 12.46
+   "score": 12.45
   },
   {
    "id": "6cf65b4ea4cd",
@@ -1260,7 +1234,7 @@
    "publishedAt": "2026-12-24T10:50:37Z",
    "language": "en",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "score": 15.74
+   "score": 15.73
   },
   {
    "id": "9dfb926eb8c9",
@@ -1273,7 +1247,7 @@
    "publishedAt": "2026-12-24T10:27:00Z",
    "language": "nl",
    "image": "https://www.bing.com/th?id=ONUT.ls04rFiHA0SK6Lk7iT0u7A&pid=News",
-   "score": 10.49
+   "score": 10.48
   },
   {
    "id": "1b4114ac26e3",
@@ -1289,30 +1263,17 @@
    "score": 14.83
   },
   {
-   "id": "fd32d1a738f7",
-   "title": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release",
-   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-rockets-time-high-amid-175058708.html",
-   "source": "Yahoo Finance",
+   "id": "e892441ca1c3",
+   "title": "‘Artificial’ Review: To Serve Man",
+   "url": "https://nytimes.com/2026/12/24/movies/artificial-review-andrew-garfield.html",
+   "source": "The New York Times",
    "sourceId": "bing-en",
-   "category": "Producten",
-   "summary": "Anthropic also appears to be benefiting from the release of Claude Opus 5.6 and Sonnet 5.6—updated AI models that offer more efficient reasoning and coding without a large surge in token price. $2.1 ...",
-   "publishedAt": "2026-12-24T09:50:00Z",
+   "category": "Samenleving",
+   "summary": "Andrew Garfield leads a superb cast as Sam Altman in Luca Guadagnino’s darkly funny cautionary tale about the company OpenAI and the world it’s remaking.",
+   "publishedAt": "2026-12-24T09:42:00Z",
    "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.I_2-R8vv8xtcKOjDd704lg&pid=News",
-   "score": 12.81
-  },
-  {
-   "id": "e04f46585495",
-   "title": "OpenAI brengt experimenteel AI-systeem terug onder strenger toezicht na incident met autonome agenten",
-   "url": "https://msn.com/nl-nl/technologie/kunstmatige-intelligentie/openai-brengt-experimenteel-ai-systeem-terug-onder-strenger-toezicht-na-incident-met-autonome-agenten/ar-AA2khUkA",
-   "source": "Newsmonkey",
-   "sourceId": "bing-nl",
-   "category": "Onderzoek",
-   "summary": "In het kort OpenAI heeft aangekondigd een experimenteel AI-model voor interne doeleinden opnieuw te introduceren, maar nu onder veel strenger toezicht. Dit besluit volgt op een opmerkelijk incident. A ...",
-   "publishedAt": "2026-12-24T09:02:00Z",
-   "language": "nl",
-   "image": "https://www.bing.com/th?id=ONUT.n7L81m4_tVc-y0xLsig4rw&pid=News",
-   "score": 10.71
+   "image": "https://www.bing.com/th?id=ONUT.XrFtqR7Xehm1bg28MZvX3w&pid=News",
+   "score": 10.39
   },
   {
    "id": "33e0cc39564c",
