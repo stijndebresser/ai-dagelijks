@@ -4,6 +4,16 @@ Een kleine, statische nieuwskrant over kunstmatige intelligentie. Elke nacht wor
 
 **Live:** https://stijndebresser.github.io/ai-dagelijks/
 
+## Hoe het werkt
+
+![Schematische tekening van AI Dagelijks](docs/assets/architectuur.jpg)
+
+1. **13 nieuwswebsites** zetten hun nieuwste AI-artikelen klaar.
+2. **Het krantenjongetje** (het programma op deze computer) haalt alles op, sorteert het en kiest de 3 belangrijkste verhalen. Een geplande taak start het elke nacht om 05:00.
+3. **De GitHub-repo** bewaart de krant: alle artikelen van vandaag plus een archief van 30 edities.
+4. **GitHub Pages** zet de krant als website online.
+5. **Jij** leest, zoekt, filtert en bewaart in je browser.
+
 ## Wat het doet
 
 - Haalt AI-nieuws op uit 13 feeds: TechCrunch, The Verge, Ars Technica, MIT Technology Review, WIRED, The Decoder, MarkTechPost, OpenAI, Hugging Face, arXiv cs.AI, Hacker News en Bing Nieuws (NL + EN).
