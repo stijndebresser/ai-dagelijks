@@ -6,7 +6,7 @@ Een kleine, statische nieuwskrant over kunstmatige intelligentie. Elke nacht wor
 
 ## Wat het doet
 
-- Haalt AI-nieuws op uit 13 feeds: TechCrunch, The Verge, Ars Technica, MIT Technology Review, WIRED, The Decoder, MarkTechPost, OpenAI, Hugging Face, arXiv cs.AI, Hacker News en Google Nieuws (NL + EN).
+- Haalt AI-nieuws op uit 13 feeds: TechCrunch, The Verge, Ars Technica, MIT Technology Review, WIRED, The Decoder, MarkTechPost, OpenAI, Hugging Face, arXiv cs.AI, Hacker News en Bing Nieuws (NL + EN).
 - Dedupliceert verhalen over bronnen heen, categoriseert ze (Onderzoek, Producten, Bedrijven, Beleid, Samenleving, Open source, Overig) en rangschikt op actualiteit, brongewicht en relevantie.
 - Bewaart 30 edities in `docs/data/archive/`; je kunt in de app terugbladeren.
 - Statische site zonder framework, buildstap of backend. Bewaarde en gelezen artikelen staan alleen in `localStorage` van de bezoeker.
@@ -43,4 +43,4 @@ De geplande taak draait elke dag om 05:00 uur Europe/Amsterdam en logt naar `~/.
 
 ## Bron toevoegen
 
-Zet een entry in `SOURCES` in `scripts/refresh.py` (`type`: `rss`, `googlenews` of `hn`). Feedparser is niet nodig; RSS 2.0, Atom en RDF worden met de stdlib geparsed.
+Zet een entry in `SOURCES` in `scripts/refresh.py` (`type`: `rss`, `bing` of `hn`). Feedparser is niet nodig; RSS 2.0, Atom en RDF worden met de stdlib geparsed.

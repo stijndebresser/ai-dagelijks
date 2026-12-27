@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27T19:19:01.212831Z",
+ "generatedAt": "2026-12-27T19:21:17.492932Z",
  "edition": "2026-12-27",
  "stats": {
-  "items": 139,
+  "items": 121,
   "sources": 13,
   "feedsOk": 13,
   "feedsTotal": 13
@@ -49,12 +49,12 @@
    "name": "arXiv cs.AI"
   },
   {
-   "id": "googlenews-nl",
-   "name": "Google Nieuws NL"
+   "id": "bing-nl",
+   "name": "Bing Nieuws NL"
   },
   {
-   "id": "googlenews-en",
-   "name": "Google News"
+   "id": "bing-en",
+   "name": "Bing News"
   },
   {
    "id": "hackernews",
@@ -81,7 +81,7 @@
    "name": "Ars Technica",
    "status": "ok",
    "count": 7,
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "id": "technologyreview",
@@ -102,7 +102,7 @@
    "name": "The Decoder",
    "status": "ok",
    "count": 10,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "id": "marktechpost",
@@ -133,25 +133,25 @@
    "seconds": 0.1
   },
   {
-   "id": "googlenews-nl",
-   "name": "Google Nieuws NL",
+   "id": "bing-nl",
+   "name": "Bing Nieuws NL",
    "status": "ok",
-   "count": 30,
-   "seconds": 0.4
+   "count": 11,
+   "seconds": 0.7
   },
   {
-   "id": "googlenews-en",
-   "name": "Google News",
+   "id": "bing-en",
+   "name": "Bing News",
    "status": "ok",
-   "count": 30,
-   "seconds": 0.5
+   "count": 19,
+   "seconds": 1.0
   },
   {
    "id": "hackernews",
    "name": "Hacker News",
    "status": "ok",
    "count": 18,
-   "seconds": 2.3
+   "seconds": 11.8
   }
  ],
  "items": [
@@ -166,7 +166,7 @@
    "publishedAt": "2026-12-27T18:35:03Z",
    "language": "en",
    "image": null,
-   "score": 25.91
+   "score": 25.9
   },
   {
    "id": "1048b4170192",
@@ -182,45 +182,6 @@
    "score": 24.71
   },
   {
-   "id": "31403a38f846",
-   "title": "Retool Gemini Helium",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGR0R1ekdFZ2ZOVmdMM3MtSHZOUW10Qkg0YjNhT1hLbC1RNlNlWEpHNm5ZdmQ2N3R1WFYwdDhpMElvTnJzS1ZZWEF0aFBpUmYzUy0xTlQ4bUpneDQ2SU9rbUs1cy0",
-   "source": "App Developer Magazine",
-   "sourceId": "googlenews-en",
-   "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-27T16:30:48Z",
-   "language": "en",
-   "image": null,
-   "score": 19.65
-  },
-  {
-   "id": "2c3abcea632a",
-   "title": "OpenAI's audiomodel: ChatGPT en Codex, nog geen API",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55MklaRlZ4bWJPWlZVblp5Zjc1MkZWSm9JMFZwQlBSdlBwR0pyYmNpNGFBcTNCaHhHemw4Q2Q3LUNERzR0SUI3bzFTdXJySHRCcmxLcmtuSTVOc05CeXl0YTlEb0xZdUY2ZHRRMzNsZVVPb1U5",
-   "source": "OrcaRouter",
-   "sourceId": "googlenews-nl",
-   "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-27T15:36:15Z",
-   "language": "nl",
-   "image": null,
-   "score": 19.54
-  },
-  {
-   "id": "b539695672d8",
-   "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT",
-   "source": "WSJ",
-   "sourceId": "googlenews-en",
-   "category": "Overig",
-   "summary": "",
-   "publishedAt": "2026-12-27T15:12:06Z",
-   "language": "en",
-   "image": null,
-   "score": 19.69
-  },
-  {
    "id": "0f101249020f",
    "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
    "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont",
@@ -234,58 +195,6 @@
    "score": 25.18
   },
   {
-   "id": "fad085b5d722",
-   "title": "Google starts blocking Gemini from code-breaking research, weeks after publishing AI-assisted RSA attacks",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13V1lPZExQRGV2VWRJWWM0cmJlN1lBZXFaRTYtdHV2QkRsXzFWWHlya0tnM0UtaHdHeUM1SkI1Z1NTY0RtQ04xYjlwVUEyamtUTW5ucDdaNTl0dTJzY2lvMW1UYk1pcnBRQUlnVmVral9SNGZRRUE",
-   "source": "CASRAI",
-   "sourceId": "googlenews-en",
-   "category": "Onderzoek",
-   "summary": "",
-   "publishedAt": "2026-12-27T15:04:56Z",
-   "language": "en",
-   "image": null,
-   "score": 21.57
-  },
-  {
-   "id": "cd4d44eddbed",
-   "title": "Google’s Gemini Titanium Exposes a Growing Problem for the Cybersecurity Industry",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObGYzb1M5bTVRUlM5WXNtRVNpSEdUcm1IdVNYSjVTT19KVENpUmZqNTBTN29lNGtfOW56ZUFxWTA2Z1ZWREhWNDl6WExzUUFBVzNpcGlrOVpGZklRZFJSNE45WkRmdWxqMjdwSjlyWlV3b1d3SmcwLVVOS255S0h6cExFRWo0aVc5UWFMbElzOXFHNmYyaFNxMl95TWctaXFHbnNIbG5kQVEzcG5QTHZEb0o1OVdsMUl4U25LNVR6UQ",
-   "source": "www.techbusinessnews.com.au",
-   "sourceId": "googlenews-en",
-   "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-27T15:02:23Z",
-   "language": "en",
-   "image": null,
-   "score": 19.47
-  },
-  {
-   "id": "80f70e37b8ba",
-   "title": "Gemini 4 Ships 4 Models in 36 Days, Delay Unproven",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmxteVBVWTY0bkRoU0VVc2JzT3R4cWQ0cDFVWjRjUjJDTkFiN3I3OWN1NkJENGh2Q0gzMjFXMURXX1YxTmhweDR5Skw5QlVZVHNNNjUzX3NselpudjA0V2JRUllWRGlsbEJBNFBzWV9rUVJxRkRhUXZ2U0pfVW44RWc1eG8",
-   "source": "shattered.io",
-   "sourceId": "googlenews-en",
-   "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-27T14:46:01Z",
-   "language": "en",
-   "image": null,
-   "score": 19.43
-  },
-  {
-   "id": "ccdf75b075df",
-   "title": "I asked ChatGPT, Gemini, and Claude what they know about me; one answer made me change my settings",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUENyM3NPMWpldS1BbDBIRnZHUkNiQk1mZGd2RGZRd1FVZjZncEhHdkZ0UnhMdkNwTDlhRFBrc3RPZzYtUGJERWZia2ZRam9RUGUzdElJYjVMMUlDTWJ0b2lRdnFfYjJtdWYtTzlXNVJsMnhXSlBoRWI0R3ZuTGRpRVJ3Qk40SjlwOHNmWEZLenlZQlZ3NnRQQkFTZVRETWxOaTUzWlIybVVPMndQTjdxbXVZVjhHT0p0azZIRm9abVJjVkxj",
-   "source": "Android Police",
-   "sourceId": "googlenews-en",
-   "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-27T14:30:10Z",
-   "language": "en",
-   "image": null,
-   "score": 19.4
-  },
-  {
    "id": "04d20d947ae9",
    "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
    "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
@@ -296,33 +205,7 @@
    "publishedAt": "2026-12-27T14:19:17Z",
    "language": "en",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg",
-   "score": 22.28
-  },
-  {
-   "id": "f0776b03e983",
-   "title": "Northwell’s CEO Has a Bigger Ambition for Google’s Gemini Than Just Saving Time",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTTVMZG40NUpEcFpzeVFIN2JnLWU3LUJWOWZtV1B0NkFrVEpIRUdZV3l1MDhIc3o3Ql91Q1k3NE1SeUxRaDFTRHhGblc0VVVBX3RkWldRUDVyWnlHUllrbkltNktTcmtlb2djRWpBdjdGNUg5alRUQXl5dlYta2xGS25LY1lGM0V0MF9zQjdCTFpLOG82RHZrUnQ5TDRvRWhrcE5aYWhxUURlMzUyOF9XdHE0MVN5VVBhaUhvRmQyaHo",
-   "source": "Inc.com",
-   "sourceId": "googlenews-en",
-   "category": "Bedrijven",
-   "summary": "",
-   "publishedAt": "2026-12-27T14:12:07Z",
-   "language": "en",
-   "image": null,
-   "score": 20.26
-  },
-  {
-   "id": "24ceac9fe3f9",
-   "title": "I used one Gemini prompt to organize my week, and it caught deadlines I'd forgotten",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWFdYNDFsRWFlOHdDaWlYRFpvLW5LSWV3Z1FkTGtDQnZ6RXlOcjJKaVMwVmxkSHpWV20wTVFmUjA2a01lM2F5anRjNnZWM09EME9iWUlrcEVhY1VpNHJYbmdWMjdXdHAxeFROdFdZOWlkbHRMNkJOVmx0M29Gc1E2RHU1Tko5UXFxZDJOem16VnlhNXYyTkE",
-   "source": "Android Police",
-   "sourceId": "googlenews-en",
-   "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-27T13:45:10Z",
-   "language": "en",
-   "image": null,
-   "score": 21.7
+   "score": 22.27
   },
   {
    "id": "2439b5d51133",
@@ -336,73 +219,21 @@
    "language": "en",
    "image": null,
    "score": 24.27,
-   "points": 236,
-   "comments": 167
+   "points": 239,
+   "comments": 169
   },
   {
-   "id": "03853a9b66a6",
-   "title": "Android is open, except for the one home screen page I can't change",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMVhYUFNVZ29xcXIxM0lMRUdyTDhtUVJGNll0Qm1ENTI1UGViLWdqcDBGdThJcDZnVDF3cktzYklmYmRvWlRqYnZOdm1wTm9NZ2VocUN3MWNKRHNRaUFQTGk3NDBhbmw1eG9hVGxlY01mRnV1WkZ4Q3FhZzVTckR5Tkluc284RWZuMHJvNzRB",
-   "source": "Android Police",
-   "sourceId": "googlenews-en",
-   "category": "Overig",
-   "summary": "",
-   "publishedAt": "2026-12-27T13:00:10Z",
+   "id": "6a84b92c6295",
+   "title": "Is Anthropic Stock a Buy Before 2027?",
+   "url": "https://fool.com/investing/2026/12/27/is-anthropic-stock-a-buy-before-2027",
+   "source": "The Motley Fool",
+   "sourceId": "bing-en",
+   "category": "Bedrijven",
+   "summary": "That's why the average Wall Street analyst expects Anthropic's growth to slow significantly, though the company should still generate around $134 billion in revenue in 2027, up about 148% year over ...",
+   "publishedAt": "2026-12-27T11:07:00Z",
    "language": "en",
-   "image": null,
-   "score": 16.71
-  },
-  {
-   "id": "0ae027c6a6ec",
-   "title": "Gemini 4 Neon 2 Benchmarks Are Only Projections",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0NzalQ2SW9hVmJmX1dkMkxiQUExS1MzMG5pSGt5b0o0a1ZraXhPLXE1bHJlRjZWYnQxamVQSGZEZ0hQamNISHRtT2JMSDFfZlNiSnRHWl9KMFRDcUo0WXFfR1VxNi02dUp1bnVsTm9VNE9EWEo5ak10M1FvTFNJZU14cWJmQjJZVkp2QkRZeDNTMWJmcFZlMF9OeXV1TkwxaFpv",
-   "source": "shattered.io",
-   "sourceId": "googlenews-en",
-   "category": "Onderzoek",
-   "summary": "",
-   "publishedAt": "2026-12-27T12:51:44Z",
-   "language": "en",
-   "image": null,
-   "score": 19.19
-  },
-  {
-   "id": "65e748e66bf7",
-   "title": "Google Pixel 10 No Longer Comes With a Premium Price Tag, Making the Gemini-Powered Smartphone Practically a Steal",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPREdyRF9PTThHbWdXcFUtTTlDeHN3MUtZZEpqbk1rYWhZTHBfY1hLVk9OX2hJS0tTeWF1cTk4MG5hM3hPUTB3WGlmOVlDb2tWakF4Y3RSbGo3Z0kxN0d2Q3BqbndRdmRudzJiQjM1TVhQS3ByVHpHNlU4QkRPLXdjRGtFUGpCeW1OSGw5WnhKNDV0cHBicl9MeGhiRHJmUDA0VkE2aWtfS0lHTWE1OFR0SGZnektoMzBXQVZQZGJnWFlkVm1Ka21RdUJfMUtCdE1XS1RBdkNTZlJ6Si14",
-   "source": "Gizmodo",
-   "sourceId": "googlenews-en",
-   "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-27T12:35:18Z",
-   "language": "en",
-   "image": null,
-   "score": 19.16
-  },
-  {
-   "id": "f26cb2cefd46",
-   "title": "Google’s Gemini Live Duplex 1 Tops Voice AI Index | Frontier",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNVFEUkM3clFtX04yZU9GZDRZczR0d2Q4c255VzVOTVVzLV8tUF9MdVVmQ0xRY1dlem4wcEJBX2xXazRNRU1DOWZ3ZDBGOEs1Y21XT2hUa2pYRE1BbDBqV2RLM0k2Q0lEbXpRaHgtRm9IY2RENElFd1R3ZXdmVkpEWEJrTFdHYkZ4V1JN",
-   "source": "The Defiant",
-   "sourceId": "googlenews-en",
-   "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-27T11:45:36Z",
-   "language": "en",
-   "image": null,
-   "score": 20.26
-  },
-  {
-   "id": "1aa8a1a62b14",
-   "title": "Gevaar van AI: hier maakt een Oxford-expert zich zorgen om",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdnVPczlTSEV3TzMtbDhBRU91Y1hiZFZYbWFfMTc4aHJ6TVh3VzhLYjBPLTU0aDd5TFdTZGh3dUtpMXVrMXFNdW1LYVNybnlkZUZNVGtwZFlUejdpbFpYQWJCU2YtQlVxRE1qMlVpSVExOWY4dmZmTmxjajQyUDJRUg",
-   "source": "Welingelichte Kringen",
-   "sourceId": "googlenews-nl",
-   "category": "Samenleving",
-   "summary": "",
-   "publishedAt": "2026-12-27T11:15:00Z",
-   "language": "nl",
-   "image": null,
-   "score": 17.99
+   "image": "https://www.bing.com/th?id=ONUT.BQpbIkTNYXMAl44JEiX63Q&pid=News",
+   "score": 19.97
   },
   {
    "id": "9043b650b17f",
@@ -454,20 +285,7 @@
    "publishedAt": "2026-12-27T10:30:00Z",
    "language": "en",
    "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
-   "score": 22.6
-  },
-  {
-   "id": "4287a3acd81b",
-   "title": "Gemini can pause a Google Ads campaign. Work accounts need not apply",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObHBVVzdhZ1VCZlhhVk5xZmFXS21mbVlLWWFXT3pHcFZrQWFuMVpKRkJGZERoNUNmVGxUdVFCajdySnNqdzk1Q2QtamZDQ3Bja1NIeTRlUkNabC1Zd0NDSnMzRVo1OTE2a1gxajc1MGM2NGhKNGpRZDlhQ0ZnWkdDUkRpVXFSeDdwVE5ld1dR",
-   "source": "PPC Land",
-   "sourceId": "googlenews-en",
-   "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-27T09:56:31Z",
-   "language": "en",
-   "image": null,
-   "score": 18.83
+   "score": 22.59
   },
   {
    "id": "c0bd46eda748",
@@ -493,7 +311,20 @@
    "publishedAt": "2026-12-27T09:50:42Z",
    "language": "en",
    "image": null,
-   "score": 20.82
+   "score": 20.81
+  },
+  {
+   "id": "e6988eb59e7f",
+   "title": "Google Is Drawing a New Line on What Gemini Can Do With Encryption",
+   "url": "https://tbreak.com/google-gemini-cryptography-safeguards",
+   "source": "Tbreak",
+   "sourceId": "bing-en",
+   "category": "Producten",
+   "summary": "Google is restricting requests to break widely used cryptography in Gemini Carbon and Neon. Defensive security and post-quantum migration remain supported.",
+   "publishedAt": "2026-12-27T09:23:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.RIyXHqNZBeY7TPnFuEWGJQ&pid=News",
+   "score": 19.75
   },
   {
    "id": "d7bbb5154d79",
@@ -506,22 +337,9 @@
    "publishedAt": "2026-12-27T09:16:39Z",
    "language": "en",
    "image": null,
-   "score": 24.05,
-   "points": 415,
+   "score": 24.04,
+   "points": 417,
    "comments": 225
-  },
-  {
-   "id": "fc5649cd6d5f",
-   "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV",
-   "source": "Motor1.com",
-   "sourceId": "googlenews-en",
-   "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-27T07:40:16Z",
-   "language": "en",
-   "image": null,
-   "score": 18.54
   },
   {
    "id": "b8b2d778a34e",
@@ -537,30 +355,43 @@
    "score": 20.59
   },
   {
-   "id": "072c23b9c057",
-   "title": "Gemini can flag which parts of a video carry Google’s AI watermark, but a clean result can still be misleading",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXgyc3E5SkhEeE1VZy04QzhFR01kV05ZTzNHUThsamctbGJoc3FPaU1vaE1WczZWbWc0MGZXX3MyX1ZWMTBrVjFFaERhTUQxN21zWkFCQXM1Mkp6MXZqWFJCaDk2ajZOZ2pjeEV4U0dRNjZPQlM1NFBrc0RyUkU0aA",
-   "source": "MIXED News",
-   "sourceId": "googlenews-en",
+   "id": "650ccc927d74",
+   "title": "Anthropic CEO Dario Amodei asks Claude AI 'Am I doing the right thing?' before major business decisions",
+   "url": "https://msn.com/en-in/news/world/anthropic-ceo-dario-amodei-asks-claude-ai-am-i-doing-the-right-thing-before-major-business-decisions/ar-AA2kpp0Q",
+   "source": "Hindustan Times",
+   "sourceId": "bing-en",
    "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-27T06:10:56Z",
+   "summary": "Anthropic CEO Dario Amodei reveals how he uses Claude AI for major business decisions, asking the chatbot if he is making the right choice.",
+   "publishedAt": "2026-12-27T06:04:45Z",
    "language": "en",
-   "image": null,
-   "score": 18.36
+   "image": "https://www.bing.com/th?id=ONUT.suO_62YsR8MCfodV0Gxv7w&pid=News",
+   "score": 19.34
   },
   {
-   "id": "64abef3ff498",
-   "title": "Verslaggever Hans hield kritisch interview met AI-chatbot",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZmxIei1GSkhCcnViM1dsQUdTa0VRRExDRmJsM0p0dG5UamdYbVFwTE1KVXV5U0hLSEdzREg0dEM0ZExPRXMxa3Bvd0F1cmNRNWR0UlZaY3pFU0gwRkFrV0VRdWhfd3hKSGxKeFpOZ0ZHb3JrN2NQOVdqY0pFOG5abW5jVGhjNGVlUE8xaVpseGZzTUVhTm16bjdmSUY1aUlx",
-   "source": "AD.nl",
-   "sourceId": "googlenews-nl",
-   "category": "Producten",
-   "summary": "",
+   "id": "72daf68d671b",
+   "title": "Northwell’s CEO Has a Bigger Ambition for Google’s Gemini Than Just Saving Time",
+   "url": "https://inc.com/tony-manganiello/northwells-ceo-has-a-bigger-ambition-for-googles-gemini-than-just-saving-time/91459030",
+   "source": "Inc.com",
+   "sourceId": "bing-en",
+   "category": "Samenleving",
+   "summary": "Northwell Health CEO Dr. John D’Angelo uses AI to reduce admin, increase time with patients, and help healthcare leaders prioritize people.",
    "publishedAt": "2026-12-27T06:00:00Z",
-   "language": "nl",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.ntdRtQMLM4ZJPi5GkcOUUA&pid=News",
+   "score": 19.33
+  },
+  {
+   "id": "73b3b05399e7",
+   "title": "Anthropic Employee Says That Claude ‘Should Be Allowed To Kill In Some Circumstances’",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "source": "Kotaku",
+   "sourceId": "bing-en",
+   "category": "Producten",
+   "summary": "While much of the world looks ahead at the coming year, bracing for potential new legislation around AI and the mountain of cyber security work ahead, Michael Graczyk’s concerns are elsewhere. Listed ...",
+   "publishedAt": "2026-12-27T05:47:00Z",
+   "language": "en",
    "image": null,
-   "score": 18.84
+   "score": 19.3
   },
   {
    "id": "8ff0e2cc2de2",
@@ -587,34 +418,34 @@
    "language": "en",
    "image": null,
    "score": 22.88,
-   "points": 125,
+   "points": 126,
    "comments": 62
   },
   {
-   "id": "726cff045cbf",
-   "title": "Waarom zei miljardair Elon Musk dat hij OpenAI als een \"nevenproject\" was begonnen?",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSG9kc0JvdEx6QWk0SzFILXZlZ1FYdHUwdFVlMW5qU25mOXlDM216bzJTRFdlTnNQRlhVWWtXUFVlc0lRaTN5V0d4MTJ1bHQzbVJWZUl0UUxWTE9STzFUejQ1QmIzZ0xWOGRMS05NeTJmU1Q4Vy1UcEhfYXVERzNKVVVFR2Z2bmFMLVdObVNPNW8",
-   "source": "Vietnam.vn",
-   "sourceId": "googlenews-nl",
-   "category": "Bedrijven",
-   "summary": "",
-   "publishedAt": "2026-12-27T03:23:04Z",
-   "language": "nl",
-   "image": null,
-   "score": 18.01
+   "id": "5ac06a8251bb",
+   "title": "Some Chinese developers adopt 'No Claude' licence to lock Anthropic out of AI models",
+   "url": "https://msn.com/en-xl/technology/artificial-intelligence/some-chinese-developers-adopt-no-claude-licence-to-lock-anthropic-out-of-ai-models/ar-AA2kpqBq",
+   "source": "South China Morning Post",
+   "sourceId": "bing-en",
+   "category": "Producten",
+   "summary": "The MIT + No Claude licence denies Anthropic permission to use the licensed materials for purposes including model training and evaluation Some Chinese technology developers, including an artificial ...",
+   "publishedAt": "2026-12-27T00:59:17Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.Eryby-9ORdvVOF6VMkn_bA&pid=News",
+   "score": 18.7
   },
   {
-   "id": "b356d21c439a",
-   "title": "OpenAI-model helpt een onderzoeker een mogelijke exoplaneet te ontdekken in de leefbare zone rond haar ster",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNjBqWG1xTGtGcnVkRVBBTllSU1dYUnotZl95RkQtX1h2QU5MMXBlTGxQbmNMdm1QLUpCd1RwOUhSYjdTQWJVSDBBbzY3MkFELWFuWE5Gd19xbnhYaEpfeWVRWFpGd2xPbnR5b2VBNEt3bG05TW9jQ05aNTBONGE4V2dSeF9CNWZiSGtyNnV6Tm9JVjZON3poSHhzUmVlWlNfWW9mVDliTzRKc1QzZU1YUHE1UHJSY1JWeWh1MlIxQldFX2gtRW1xMlRwMlVLOUp3c1NibmhEWC1obEpqR3Z2LTQwcnk3Zw",
-   "source": "Notebookcheck.nl",
-   "sourceId": "googlenews-nl",
-   "category": "Onderzoek",
-   "summary": "",
-   "publishedAt": "2026-12-26T23:45:00Z",
-   "language": "nl",
-   "image": null,
-   "score": 17.85
+   "id": "b390a4c19891",
+   "title": "GM builds new OnStar AI Assistant with Google Gemini models",
+   "url": "https://gcn.com/gm-onstar-ai-assistant-gemini/24292",
+   "source": "GCN",
+   "sourceId": "bing-en",
+   "category": "Producten",
+   "summary": "GM and Google Cloud launch a Gemini-powered OnStar AI Assistant, debuting on the 2027 Cadillac LYRIQ with offline support.",
+   "publishedAt": "2026-12-27T00:00:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.MZzHsOHhQtFk4CH7eYN1uw&pid=News",
+   "score": 18.58
   },
   {
    "id": "6b145269f384",
@@ -632,45 +463,6 @@
    "comments": 73
   },
   {
-   "id": "0d0f6f5c6baf",
-   "title": "Oracle reageert op kritiek van Burry, aandeel nog 50% onder het hoogste niveau",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVU9YTUR1d3BHYkhaVFZrS3lPMGo5ZTdGUkRGdEplZWVTLVhvb2s2U2w1VVBfWlR2NUQwN2xiMlFCSWNFOUVIZUdsNUR1X1cya0NrUzNTWXRteHpvZUxWdm5kWjYzYVp5eGVEUDI0YXR0d29pOGRhd0tpeE9ESllyWXoxWGZjakl6NFV5U2xhUHFscklqVksweFRnX3VWZUF3dmJLNU95aDdDdDZubzBvY1dlNlF2NG84RVBlXw",
-   "source": "IDNFinancials",
-   "sourceId": "googlenews-nl",
-   "category": "Bedrijven",
-   "summary": "",
-   "publishedAt": "2026-12-26T23:00:00Z",
-   "language": "nl",
-   "image": null,
-   "score": 14.96
-  },
-  {
-   "id": "2bbc43581a47",
-   "title": "Gemini built me a Spotify Wrapped for my whole year using my Google data",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWswNU9UcHV1RmlhaEpvR2FVbl9hbUNfVTg3M0cxUkhKd2t5cy04Uy1kVUloekk2LXRadlVudW82cnlUQ09Cd011Z0ZrZjdDQ2c0UFBLY0g5dld3M3ZyalNkUUI2MlFEbEIwTE9VcHhMNDJsbHgxSlVJYk4ydnRsR3o5QQ",
-   "source": "Android Police",
-   "sourceId": "googlenews-en",
-   "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-26T22:00:10Z",
-   "language": "en",
-   "image": null,
-   "score": 17.34
-  },
-  {
-   "id": "b9c84e35b340",
-   "title": "Acht AI-bedrijven beloven een onafhankelijke controleur. Wat moet er op 31 december klaar zijn?",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU2UtMHg4RllyeUJJdVdTMjM4R0V3dkt2eXNXa0hjTnRsdHVXYnVwMU9HbmdnZWlUNmlQamd4dGMzbTJndDA4U1BaOWVOUFhBNHFTUWMtc1IzdGZuT2RCR2xTbHRGZ0M1MDdaT0h1THlJbzJ6VXFVNXQzMW5yZUt5N0sxaGdfWVR1bFJPZXBaN3E1UzAxLVVCcDZrMXhKR2c",
-   "source": "AI Wereld",
-   "sourceId": "googlenews-nl",
-   "category": "Overig",
-   "summary": "",
-   "publishedAt": "2026-12-26T21:35:00Z",
-   "language": "nl",
-   "image": null,
-   "score": 17.18
-  },
-  {
    "id": "91b43cc492d4",
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
@@ -682,32 +474,6 @@
    "language": "en",
    "image": null,
    "score": 21.97
-  },
-  {
-   "id": "a1c01d1dca81",
-   "title": "Google Search edits photos now, so I tested it against Photos and Gemini",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON1k0NDFfSzlZTTh0SHZPNld4VUJ2MVNfbEZZTjNGZnpCSk16ZUdIRElSRzRBQUFQUF9PenZwWlhTNllxTm5FajcySGdQU2o1X2VSaGN3dFJWcTBQWm1mRVdGZXRsVlgxTjQyWnFNY1NYSXZ2SU1pSzUtcC1wVWhQQWpEWnQyR25xNUJVaWpkeHB3azFvREEwZDVLRFhFYlV6TGk4X0lfamxIOFNVb2c",
-   "source": "Android Police",
-   "sourceId": "googlenews-en",
-   "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-26T20:15:10Z",
-   "language": "en",
-   "image": null,
-   "score": 17.12
-  },
-  {
-   "id": "fd05287b92ad",
-   "title": "Het gebruik van kunstmatige intelligentie in de oorlog met Iran",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVjlZUGFSZGhnTEY1dHg3NWtVc0hER2pIZTdCblpEWkRnVGdaZGtUU2hhQ0lveWx6ZDhpcGFwajBUUnZZeGZUZjl2eWF1VEVxS1hWRld6UF9vbEZ1QWNodUZvd2gzSjR0SHdqbk9ZSVo4M2JmMjBrWFM1ZEJQblhIQ2N2RGFGZC02TXZnbEZ6ZmM0UE13QlE",
-   "source": "Aurora Israel",
-   "sourceId": "googlenews-nl",
-   "category": "Beleid",
-   "summary": "",
-   "publishedAt": "2026-12-26T20:05:41Z",
-   "language": "nl",
-   "image": null,
-   "score": 14.6
   },
   {
    "id": "62186e649009",
@@ -723,32 +489,6 @@
    "score": 21.18
   },
   {
-   "id": "477469cd693f",
-   "title": "Je nieuwe baas is geen mens: topman voorspelt dat AI straks orders uitdeelt op kantoor",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaGowMzQ0NXY2dTdKb3l2UTdYYm1zVWJkMld5dEZGWHhwS2VTSTRyQXZZbC0wTXdZM1hQbVBnWUktVDVVU19uWmpWTDZWRG02ZlpMLWRPeXNCeE1NS0h5bHY0cm1tcFd3S2ZGa3pBb3ZrT1dtb3lJZU1qeHZfYm1UbmFQZW84NmJ5TlI3aFVMdEpOOThUTjQ3cXlObGxYNndIdzUzTUxfYlNSX1I1QVFvZUwtTUN2WDBIamJSdXlCd285NURUMTJMV1VkNC1pdlhVRWc",
-   "source": "De Telegraaf",
-   "sourceId": "googlenews-nl",
-   "category": "Samenleving",
-   "summary": "",
-   "publishedAt": "2026-12-26T18:40:00Z",
-   "language": "nl",
-   "image": null,
-   "score": 14.42
-  },
-  {
-   "id": "491d4223abb4",
-   "title": "Hoe Nvidia met eigen taalmodellen een concurrent van OpenAI, Anthropic en Google kan worden",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQk1uNS1iRVA0N1VzLWViZjRBT1hUSllLOEtGYjQwb1NZWDZhX01PSUd3RmYxbmV4bkk3enVnM1AtbVh0ek9YbWNIZHRrUWlXU2pSV3NGTHVxRjJINU5XMXdnb2J6Q3pHLUozVVpXY0tTODZDYTY0V0JNRi11ejhnQmZ2SEh0S1NBX0s4RFlBWHlMMXNfUkJEUUh1N2lJUFhGMnc",
-   "source": "www.debelegger.nl",
-   "sourceId": "googlenews-nl",
-   "category": "Bedrijven",
-   "summary": "",
-   "publishedAt": "2026-12-26T18:35:11Z",
-   "language": "nl",
-   "image": null,
-   "score": 18.71
-  },
-  {
    "id": "fc0b80cb7d7c",
    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
@@ -759,20 +499,7 @@
    "publishedAt": "2026-12-26T18:25:12Z",
    "language": "en",
    "image": null,
-   "score": 21.29
-  },
-  {
-   "id": "b995ca69e9f2",
-   "title": "ChatGPT-baas steekt $30 miljoen in landgoed: bouwt hij een bunker?",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUx2cTFqRHU1SzV1Z3NIbTcyT000R3UtSW1RT2tzQWtZRlduTjBDMDkxRVl4SmI2TjBKUTc3MFJVTmJJVExRbEZiSWg5M3YwQ0NvWmhHRnF3Mm1Cc21VSmRhckxYQkNrWVJXbGZHOWxuUW5tWERmT1BfZDVHOTFyZGZuOXkySENhS3ZjM1FucnpqTndTYTBJRWt1VE5QYnhyNFdR",
-   "source": "Newsbit",
-   "sourceId": "googlenews-nl",
-   "category": "Bedrijven",
-   "summary": "",
-   "publishedAt": "2026-12-26T16:58:00Z",
-   "language": "nl",
-   "image": null,
-   "score": 16.71
+   "score": 21.28
   },
   {
    "id": "a9af9ae6594c",
@@ -785,7 +512,7 @@
    "publishedAt": "2026-12-26T16:19:19Z",
    "language": "en",
    "image": null,
-   "score": 24.33,
+   "score": 24.32,
    "points": 1149,
    "comments": 450
   },
@@ -805,32 +532,6 @@
    "comments": 147
   },
   {
-   "id": "e6ba744f36ee",
-   "title": "Wat je van kunstmatige intelligentie kunt verwachten in 2027",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWWxOcXNoSHplTnVMeGdhRURRQjFSWEltamhQNFBOeUtkcjAzNUpNTkZwRVVTNDh5clhEcDFYSkUya09ZSnNLakotcFZPQlhBLXhqRlFfZk1HaUVWbXRWYkZFNUtfRFZqdzljNDJ2cWJCWmdHdFR1SGdYX2RCM0kyU1JlU25qUUpBZWoxRC0ta00ycUxkOHEzU2FHN1JPQQ",
-   "source": "Pasquale Pillitteri",
-   "sourceId": "googlenews-nl",
-   "category": "Overig",
-   "summary": "",
-   "publishedAt": "2026-12-26T14:55:08Z",
-   "language": "nl",
-   "image": null,
-   "score": 13.95
-  },
-  {
-   "id": "17bea91e81a8",
-   "title": "Kunstmatige intelligentie die je al jaren ongemerkt gebruikt",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWVdwdUhEVEd2MXhJc0h0aklyMjE2RVNBU1BnTUZCMy16TEM3UjNibk9xYWZzS3JtcE91Z0Z6NnRFV0dBUHUwWUJpaWFDajlDNG9LRmFQN3RGbXRrSUxvcTh0d1E4TTRZVDdQLVlscXZuN3dWX3dBeGd3NDQ5LWxzaVp6LVg2d3ZqV3VnUWVXNVY1aE0",
-   "source": "Pasquale Pillitteri",
-   "sourceId": "googlenews-nl",
-   "category": "Overig",
-   "summary": "",
-   "publishedAt": "2026-12-26T14:47:18Z",
-   "language": "nl",
-   "image": null,
-   "score": 14.53
-  },
-  {
    "id": "6551f04a5d98",
    "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
    "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns",
@@ -841,20 +542,7 @@
    "publishedAt": "2026-12-26T13:36:24Z",
    "language": "en",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/red_cross.png",
-   "score": 20.19
-  },
-  {
-   "id": "9606a28e9645",
-   "title": "'AI-bedrijven en Amerikaanse regering werken aan meldsysteem voor AI-incidenten'",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSndlamNHSkpOOTFrcXhwTFJXLVNQa0IyUHNvMUJjYjBudjBnSlBBeHRCZm5kVTB2SnJJejBvY050dFBzUFRITERTNnpHb3pnN2hoLXY1clNLN3h5TEtxbVJ0c0lCUGIxOU5qMGdBUUttVk5uWFJKc1R5cTNGOEg3TzRwWDQteFp2QVB0UE8wU0JJQnBoNFduaXFvYUQzWnVneGlpSXVxQzQ1SVFzenVDbkhKenJlV0J1RkE",
-   "source": "Tweakers",
-   "sourceId": "googlenews-nl",
-   "category": "Beleid",
-   "summary": "",
-   "publishedAt": "2026-12-26T11:42:22Z",
-   "language": "nl",
-   "image": null,
-   "score": 13.55
+   "score": 20.18
   },
   {
    "id": "1857bbc8e206",
@@ -867,7 +555,7 @@
    "publishedAt": "2026-12-26T11:32:50Z",
    "language": "en",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_fake_citations.jpg",
-   "score": 17.13
+   "score": 17.12
   },
   {
    "id": "161f3c47fa7b",
@@ -883,19 +571,6 @@
    "score": 17.59
   },
   {
-   "id": "3f835fd15901",
-   "title": "Gratis ChatGPT Plus voor onderzoekers, voorwaarden en aanvraag",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmprU1liTGxJZWU1Snp0UnczcXJZcWtUUWNqeWc1VUtKVm5zWFc1NkZJbm1GcFNiclJsNHFlTGVaUGVXdE5Cb2t2RjdnWi1JazNySGFUTk1oaTZ6T3JBeWJKQzZVeDh0SmFVZ3VBTWNfM1pUdkRoMmNLQUR5RHQ5OWhVcTJ4NUNDYmRZdDlwQTlaRHl1S0lLQ2QyZ25MSy1qMW9GMkc1WU8",
-   "source": "Pasquale Pillitteri",
-   "sourceId": "googlenews-nl",
-   "category": "Onderzoek",
-   "summary": "",
-   "publishedAt": "2026-12-26T10:35:07Z",
-   "language": "nl",
-   "image": null,
-   "score": 15.91
-  },
-  {
    "id": "fa6de52358d4",
    "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
    "url": "https://wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
@@ -906,20 +581,7 @@
    "publishedAt": "2026-12-26T10:30:00Z",
    "language": "en",
    "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
-   "score": 21.8
-  },
-  {
-   "id": "0aba15e3272f",
-   "title": "Magisch kapitalisme in Silicon Valley: AI-leiders zoeken houvast bij heksen en astrologen",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOHBxQ3ltb0cwZE8wTXlXQmZ1d2k5QzRBRHl6N0t2YTZMQnRja3pYVE9zZTdmOXJnbjdiRDM5NjV3MnZ1eEVDNzgtQkJnS3gyYkxaWmoyeW4xczhjMzhPbDN1OFVlMHgtWExRTjExNV9UMFE1S2RKVmNWV0xWOWRNTzhvUGx3M2hhRFNUUmgwUU1reG5TQlNwWkxKQ1ZPMmRtN0VPU2pPYmxFWXU0ZFA1STNmQjZ2RkRFd0N1cG94OW41SUg4WFk4VVYweHdSMkVyM25vS2ZISENPamFGV2NUNA",
-   "source": "bnr.nl",
-   "sourceId": "googlenews-nl",
-   "category": "Overig",
-   "summary": "",
-   "publishedAt": "2026-12-26T10:28:25Z",
-   "language": "nl",
-   "image": null,
-   "score": 13.39
+   "score": 21.79
   },
   {
    "id": "a841a80c1c0c",
@@ -932,7 +594,7 @@
    "publishedAt": "2026-12-26T10:19:36Z",
    "language": "en",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg",
-   "score": 16.68
+   "score": 16.67
   },
   {
    "id": "3fd423ca29c1",
@@ -945,111 +607,59 @@
    "publishedAt": "2026-12-26T10:00:00Z",
    "language": "en",
    "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
-   "score": 18.94
+   "score": 18.93
   },
   {
-   "id": "31a62fc124d1",
-   "title": "‘Het is dringend tijd om de stekker uit AI te trekken’",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1Y5bVZLLWhKSkZnQmFpbUlXMWNzRUtLbXpzeU9UMWYwaGU3Y0RlY015NXYwUXowZF8wOEtwb2NCN3Z6R1Q1cERGX1UtU2NQNmNMdnpjRVkyUzVTQkk2RWozQTQxMEZuaHY3WUlXS2RZdWdKU1RQLTNadVZVRDQ1dEZycjFVSldD",
-   "source": "Knack",
-   "sourceId": "googlenews-nl",
-   "category": "Overig",
-   "summary": "",
-   "publishedAt": "2026-12-26T10:00:00Z",
-   "language": "nl",
-   "image": null,
-   "score": 13.34
+   "id": "7cf8bd5d1619",
+   "title": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
+   "url": "https://fool.com/investing/2026/12/26/berkshire-hathaway-owns-35-stocks-only-1-is-a-big-bet-on-artificial-intelligence-ai",
+   "source": "The Motley Fool",
+   "sourceId": "bing-en",
+   "category": "Samenleving",
+   "summary": "Berkshire owns 35 stocks, spread across consumer brands, banks, insurers, energy, homebuilders, and an airline. Apple, American Express, Coca-Cola, Bank of America, and Alphabet account for about 70% ...",
+   "publishedAt": "2026-12-26T07:15:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.-7nMyirzXNAJvoDJYBGGPw&pid=News",
+   "score": 15.79
   },
   {
-   "id": "98f3391b6178",
-   "title": "Silicon Valley betaalt heksen en astrologen, ook bij OpenAI en Meta",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVV9jcGphZGdYdWVUYjAxdWpYT1RrQ0ppM1IzV0xCLXNJeVVLNy1tby1ZcmFQQ2R6VTV4Z3BYMFdqMWxocEJSeUlhTzV5cmo3b0RGWi1kQURaNDJISEF0X255cEZidGtjUkxPMk52Z0gyQlVZUm0zd1dCQm1hajRvNWZBTTA5Sl9NaFBVaHN2cHBSZw",
-   "source": "Pasquale Pillitteri",
-   "sourceId": "googlenews-nl",
-   "category": "Overig",
-   "summary": "",
-   "publishedAt": "2026-12-26T09:52:30Z",
-   "language": "nl",
-   "image": null,
-   "score": 15.82
-  },
-  {
-   "id": "23dd75718e79",
-   "title": "AI heeft voor de derde keer dit jaar een groot wiskundig raadsel gekraakt",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcFpReEZUTFA5NnM5X3JKcVZfNWN6OV9lbWt6VExHdGxBZ3hGSkoycWQzXzRGNkxDVndzLUh0UXY4RFBBMXhjTjdCZnViYmFPbG4xZkZ5anhreUdpMGFRWHdBX0pTTHhsS2hWejVNMjJfOFRLaVRwRWxHbWVYbUItaGY1OWZfTDRJT0hyX0dSdE1vTzV2UUd6Wl8wOURwTkYtWURaSEpRWmctZ3NEWUE",
-   "source": "New Scientist",
-   "sourceId": "googlenews-nl",
-   "category": "Onderzoek",
-   "summary": "",
-   "publishedAt": "2026-12-26T08:34:49Z",
-   "language": "nl",
-   "image": null,
-   "score": 13.16
-  },
-  {
-   "id": "b4a3aea9de2e",
-   "title": "Miljardair: in 2040 draait 40% van de wereldeconomie op AI en robots",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTnk2TWpnT3RhazVCSkZESDE4bUNiTDhUc1JJNFl1amtwcXBWdGRsMWpRQkJGY3AzMW94WVA4QmNZLUVPdWtTMnhUTlZkVUpwbVJmWFVRTjk1ZW1qTzg1cEJXLWQzVFVBRHowclFCQ0tGMV9tUzI3LVAyZG9tbk9YT0xkeVRoVEhG",
-   "source": "Newsbit",
-   "sourceId": "googlenews-nl",
-   "category": "Bedrijven",
-   "summary": "",
-   "publishedAt": "2026-12-26T07:59:00Z",
-   "language": "nl",
-   "image": null,
-   "score": 13.08
-  },
-  {
-   "id": "b9444ad767cf",
-   "title": "Raad worstelt met opkomst kunstmatige intelligentie: ‘Niet gemakzuchtig worden, zelf blijven denken’",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNam5SMmtYVGRYc25xeXhGRWt6Wkd5XzROTDZIcHY4VjhDcWxUWkdKUXBWS2JQLTNpSTYtampxaUN6d0FtSEpxLUctV0ZDRFl0a1hjRmtLS2lQM0RsT1ByN0R3cmIxMDA1a2l4WUlMakFsWmh5RGJHUkV3ekNzdTdTcl80Z2w4STZTSVpqOGdDQ2lnZVJfSTZsaW1YZGM5azBGb211YUJRb0gyQmFqdmxWSTZPYw",
-   "source": "Almere DEZE WEEK",
-   "sourceId": "googlenews-nl",
-   "category": "Overig",
-   "summary": "",
-   "publishedAt": "2026-12-26T07:14:00Z",
-   "language": "nl",
-   "image": null,
-   "score": 15.09
-  },
-  {
-   "id": "5c632556fd02",
-   "title": "De Make in Vietnam 2026-prijs zal voor het eerst producten selecteren die gebruikmaken van kunstmatige intelligentie.",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa2tKRmt0WFlad3owdzBPWElfUXpHWmZtaVZvVTUwdmsyX0ZGSW1SR1JLWXFCRDVfaDJPVFFydGo5NkhFRkZBbUcyUlZteTduVVFlazFKRVRuUmxaejcxQ05NUWxqQTZ6el9od2dpckFkOGFUZnVSaEtKQWtiMDMxRVVwV25WQjlsZHhHYUxueWRpYU82Qi1ha201MkRuSVh6Y2loLQ",
-   "source": "Vietnam.vn",
-   "sourceId": "googlenews-nl",
-   "category": "Bedrijven",
-   "summary": "",
-   "publishedAt": "2026-12-26T05:56:53Z",
-   "language": "nl",
-   "image": null,
-   "score": 12.83
-  },
-  {
-   "id": "ac336e5df4ca",
-   "title": "AI \"brengt kinderen ter wereld\" en organiseert virtuele bruiloften tijdens interne tests bij OpenAI.",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT3M0MjFHV0hjaWdZZ3hjNUN4OENRWi1kbTV3UkQzRE5uWFh6VlhINloxUFhuemZ0UzkxZGtuc1ZjVnBHQlRydnZyS1JvTWNzWHlybGlfZHM4ZXBNV0llY3ZNWXhadmFTWU80d3lvc2VmQTFrZkx1cWRudm9fQUdxaVFZSDBUbVV4aWt0S09EeDNoUkRVNzVv",
-   "source": "Vietnam.vn",
-   "sourceId": "googlenews-nl",
+   "id": "217bb10610cd",
+   "title": "What Do Anthropic (ANT) Claude Upgrades Mean For Safety And Enterprise AI?",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-claude-upgrades-mean-130907493.html",
+   "source": "Yahoo Finance",
+   "sourceId": "bing-en",
    "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-26T03:55:07Z",
-   "language": "nl",
-   "image": null,
-   "score": 15.08
+   "summary": "Anthropic PBC (NasdaqGS:ANT) released Claude Opus 5.6 and Sonnet 5.6 with expanded coding, spatial reasoning and vision features in December 2026. The launch introduced new safeguards that restrict ...",
+   "publishedAt": "2026-12-26T05:09:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.kDQLQSGiC5wAraLCckst_g&pid=News",
+   "score": 16.22
   },
   {
-   "id": "f1bc6690dd08",
-   "title": "De paradox van Japan in het licht van de generatieve AI-golf.",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTE1LWmUtMHU5SE5vSE5ZajRZMzFkWDdERmRWNGdQZXFhNEhUTy1EUldYWmEwV3RVNEI0OVZRUFJwY3pfYV9DRWtQM2N4SWRNdjZ0dzlmTVJRT2ZMMWFPZFl2MUxoMjk0VFBtSkt3ZFdBYUY2SVNOVFpaQnp6Um1Pbg",
-   "source": "Vietnam.vn",
-   "sourceId": "googlenews-nl",
-   "category": "Overig",
-   "summary": "",
-   "publishedAt": "2026-12-26T01:20:35Z",
+   "id": "0d67f224e7e5",
+   "title": "Harvard Researcher Says Anthropic’s AI-Generated Biological Hypotheses Contain “Obvious Biological and Chemical Constraints That Claude Has Overlooked”",
+   "url": "https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings",
+   "source": "Futurism",
+   "sourceId": "bing-en",
+   "category": "Onderzoek",
+   "summary": "A team of PhD researchers from Harvard and Stanford insists that one of Anthropic's latest \"biological breakthroughs\" is actually AI slop.",
+   "publishedAt": "2026-12-26T03:50:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.1thh1SrBhBQ6xVRs6FOaWQ&pid=News",
+   "score": 16.06
+  },
+  {
+   "id": "8d4b10cd577a",
+   "title": "Vervangen door AI: hoogopgeleide techwerkers in Silicon Valley vinden geen baan",
+   "url": "https://nos.nl/artikel/2645394-vervangen-door-ai-hoogopgeleide-techwerkers-in-silicon-valley-vinden-geen-baan",
+   "source": "NOS",
+   "sourceId": "bing-nl",
+   "category": "Samenleving",
+   "summary": "AI zorgt voor nieuwe goudkoorts in techstad San Francisco. Maar de mensen die techbedrijven groot maakten, zijn steeds minder zeker van hun baan.",
+   "publishedAt": "2026-12-26T02:46:00Z",
    "language": "nl",
-   "image": null,
-   "score": 12.25
+   "image": "https://www.bing.com/th?id=ONUT.Jf1WkrjgrqPdcvy259ThyQ&pid=News",
+   "score": 15.23
   },
   {
    "id": "c29ce0efef08",
@@ -1063,45 +673,6 @@
    "language": "en",
    "image": null,
    "score": 18.61
-  },
-  {
-   "id": "cf39f7c524da",
-   "title": "OpenAI breidt financiële AI uit met nieuwe databronnen",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTzk3WTZ2Y1JMZ3RIZklKT2JOcS13VTNaZVRJcVZSOS1uTHZWdUNyeUdMM2Jtak9CaThYUkhZYXdUMWQ1Z2R6UHJvYVQ2UENOaGdDX3p1TmZOWXgtcnBsMktXclpMd2Z6X1pmeWJXTy1fdkpTSG84V19ONlNoX3RHaXI5OGNMMEt4T2YyWVRpRXVXNFRxbGNhMGVyeWplTDRNazU4",
-   "source": "Dutch IT Leaders",
-   "sourceId": "googlenews-nl",
-   "category": "Overig",
-   "summary": "",
-   "publishedAt": "2026-12-25T23:05:46Z",
-   "language": "nl",
-   "image": null,
-   "score": 15.67
-  },
-  {
-   "id": "c0aecc90e1d9",
-   "title": "Een opera, een dochter en 44 kussen: OpenAI reconstrueert bizarre bruiloft van AI-agents",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWW94N2lpQnNmVDNvVWFiYktCLV9VUEljQUFoU2tqR0JoRkM4dnpiUExjcGdnRDFRdmtmNWxiSVRtajJkM2FMSFB3TU9ZVi1RbFZ0bUtTdElLbTNFSWNwNEpYc2ZKeFc0dzlNT2pMRVZ5NzBEekpHTERzUmRabm5QYXRjSmtFWTFSX2N1VFhLLVB6YTBZZ3RVbVd5cnltV0dldl9OMm5jM29pWjVkNVdkRS1fRk1VZUM3X2pHcnk1clE3VDQ4ZGI2OEEtZ2EtV1kzSU9sVUJKcldpV0E",
-   "source": "De Tijd",
-   "sourceId": "googlenews-nl",
-   "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-25T22:04:11Z",
-   "language": "nl",
-   "image": null,
-   "score": 14.34
-  },
-  {
-   "id": "0b49296b3eef",
-   "title": "Kunstmatige intelligentie maakt de weg vrij voor baanbrekend onderzoek in de gezondheidszorg | HTV Midday News, 25 december 2026",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU3NYSDRSSm02SldDZ1g1R2liOWJCdDcyVGpkNVhDUlcxQjI1X2IxTW1IazU1OTJYTjVnRkM5Wk9lZ0V1RzZuUEJ2a2NMWk4xNlFsRkNxYURXODJPb2lnV3ZXTkU5elFXUDI5WXFINTRXbmxvS1EwWVVaYVBtamZkZmQzZFJKcDlpTEVSZ3ZLLW12S0F3M0FkZURGR1dOblhMd0ZSMWxzU2h4VlNyZzhweHQzeTJZWVNSYjgwS0NhTmc4bHVodm1FQzB4S2dYYlFh",
-   "source": "Vietnam.vn",
-   "sourceId": "googlenews-nl",
-   "category": "Onderzoek",
-   "summary": "",
-   "publishedAt": "2026-12-25T21:18:25Z",
-   "language": "nl",
-   "image": null,
-   "score": 11.75
   },
   {
    "id": "ed76c0b96ecd",
@@ -1119,19 +690,6 @@
    "comments": 299
   },
   {
-   "id": "0a565e695627",
-   "title": "Volgens OpenAI is de hoogste score in 2026 met 22.3 punten gestegen en in 2025 met 9.4 punten.",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQndlcVhvSzZJNmtsQmhNYzFKMEpfbFZwTUs3ZzNzTTFNWi1aRnpPVEdpOEx1M1pCUjdpNERHVjA3cU9JNkFNVkdaU0Q4QUdHd3JoMjdHTm94SmlJOWpIems2R3FFRE9xT1BCYnowaElsSFdFZVFIYnZBXzRNRWZRODhZeF9CUFFXRW5BY3BWdVVFdUE",
-   "source": "FourWeekMBA",
-   "sourceId": "googlenews-nl",
-   "category": "Overig",
-   "summary": "",
-   "publishedAt": "2026-12-25T19:53:22Z",
-   "language": "nl",
-   "image": null,
-   "score": 14.07
-  },
-  {
    "id": "9148e31342dd",
    "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
@@ -1145,6 +703,32 @@
    "score": 18.11,
    "points": 81,
    "comments": 9
+  },
+  {
+   "id": "60448346c74e",
+   "title": "OpenAI missed a warning from its own system",
+   "url": "https://msn.com/en-us/news/money/openai-missed-a-warning-from-its-own-system/ar-AA2klFbv",
+   "source": "TheStreet",
+   "sourceId": "bing-en",
+   "category": "Samenleving",
+   "summary": "OpenAI's monitor spotted a safeguard override but never sent it to a human. The reason exposes a weak spot for any company using software agents.",
+   "publishedAt": "2026-12-25T16:34:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.9b-5uA5xSdukZY9netz0Ng&pid=News",
+   "score": 14.65
+  },
+  {
+   "id": "fd7133793966",
+   "title": "Artificial Intelligence",
+   "url": "https://wsj.com/tech/ai",
+   "source": "The Wall Street Journal",
+   "sourceId": "bing-en",
+   "category": "Samenleving",
+   "summary": "Read Artificial Intelligence on The Wall Street Journal ...",
+   "publishedAt": "2026-12-25T16:01:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.XbvQn4Ei1XJgulj0ZTT5dQ&pid=News",
+   "score": 15.08
   },
   {
    "id": "2f7888b38015",
@@ -1162,6 +746,32 @@
    "comments": 14
   },
   {
+   "id": "de33efbf9aff",
+   "title": "Een opera, een dochter en 44 kussen: OpenAI reconstrueert bizarre bruiloft van AI-agents",
+   "url": "https://tijd.be/ondernemen/technologie/een-opera-een-dochter-en-44-kussen-openai-reconstrueert-bizarre-bruiloft-van-ai-agents/10710673.html",
+   "source": "De Tijd",
+   "sourceId": "bing-nl",
+   "category": "Producten",
+   "summary": "Een groepshuwelijk, een Chinese opera, jaloerse episodes en zelfs de geboorte van een dochter. In een lijvig onderzoeksrapport onthult ChatGPT-maker OpenAI hoe 17 AI-agenten onverwacht een eigen leven ...",
+   "publishedAt": "2026-12-25T14:02:00Z",
+   "language": "nl",
+   "image": "https://www.bing.com/th?id=ONUT.O7fHo4gEBDwwUc-LmJHzxQ&pid=News",
+   "score": 14.33
+  },
+  {
+   "id": "fcef42b4a1d7",
+   "title": "Koning Willem-Alexander waarschuwt voor risico’s ai",
+   "url": "https://computable.nl/2026/12/25/koning-willem-alexander-waarschuwt-voor-risicos-ai",
+   "source": "Computable.nl",
+   "sourceId": "bing-nl",
+   "category": "Samenleving",
+   "summary": "Koning Willem-Alexander maakt zich zorgen over de snelle opmars van kunstmatige intelligentie (ai). In zijn kersttoespraak waarschuwde hij vrijdagmiddag voor de gevolgen van intelligente machines die ...",
+   "publishedAt": "2026-12-25T12:06:00Z",
+   "language": "nl",
+   "image": "https://www.bing.com/th?id=ONUT.I-7JP0IKmmgg53RINQn3QA&pid=News",
+   "score": 12.79
+  },
+  {
    "id": "55db88c86261",
    "title": "Jensen Huang and the dark side of the founder myth",
    "url": "https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
@@ -1172,7 +782,59 @@
    "publishedAt": "2026-12-25T12:00:00Z",
    "language": "en",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "score": 17.59
+   "score": 17.58
+  },
+  {
+   "id": "77208867dc5a",
+   "title": "AI-agenten van OpenAI trouwen met elkaar in zelfgebouwde virtuele wereld, maar medewerker blijkt belangrijke rol te spelen",
+   "url": "https://msn.com/nl-be/nieuws/other/ai-agenten-van-openai-trouwen-met-elkaar-in-zelfgebouwde-virtuele-wereld-maar-medewerker-blijkt-belangrijke-rol-te-spelen/ar-AA2kksIa",
+   "source": "VRT",
+   "sourceId": "bing-nl",
+   "category": "Onderzoek",
+   "summary": "AI-bedrijf OpenAI heeft beelden vrijgegeven van een virtueel groepshuwelijk tussen AI-agenten. Tijdens een experiment begonnen die gedichten en muziek te schrijven en organiseerden ze zelfs een bruilo ...",
+   "publishedAt": "2026-12-25T09:20:41Z",
+   "language": "nl",
+   "image": "https://www.bing.com/th?id=ONUT.RJo61vMHM3O_JYx9cEJE7w&pid=News",
+   "score": 13.75
+  },
+  {
+   "id": "25ee805cce42",
+   "title": "Koning in kersttoespraak: 'Lijkt alsof wereld die we kennen omver wordt geblazen'",
+   "url": "https://nu.nl/koningshuis/6420986/koning-in-kersttoespraak-lijkt-alsof-wereld-die-we-kennen-omver-wordt-geblazen.html",
+   "source": "NU.nl",
+   "sourceId": "bing-nl",
+   "category": "Samenleving",
+   "summary": "Koning Willem-Alexander stond vrijdag tijdens zijn kersttoespraak stil bij de ongemakken, maar ook bij de kansen rond technologische ontwikkelingen zoals kunstmatige intelligentie. Hij moedigde mensen ...",
+   "publishedAt": "2026-12-25T05:10:00Z",
+   "language": "nl",
+   "image": "https://www.bing.com/th?id=ONUT.pwqzm5amRNd24ESeKxxzeA&pid=News",
+   "score": 13.43
+  },
+  {
+   "id": "b96af016911a",
+   "title": "Techreuzen pompen miljarden in AI, maar beleggers belonen het zuinige Apple",
+   "url": "https://bnr.nl/nieuws/tech-innovatie/10617810/techreuzen-pompen-miljarden-in-ai-maar-beleggers-belonen-het-zuinige-apple",
+   "source": "BNR Nieuwsradio",
+   "sourceId": "bing-nl",
+   "category": "Bedrijven",
+   "summary": "Apple houdt investeringen en overnames klein, maar genereert met een lichte balans enorme kasstromen voor aandeelhouders.",
+   "publishedAt": "2026-12-25T05:03:00Z",
+   "language": "nl",
+   "image": "https://www.bing.com/th?id=ONUT.dEyccvvo95gKvOLCfVNBEQ&pid=News",
+   "score": 10.71
+  },
+  {
+   "id": "99919167978a",
+   "title": "Koning Willem-Alexander spreekt zich in kersttoespraak uit over AI: ‘Eén uitgestoken hand doet meer dan duizend digitale duimpjes’",
+   "url": "https://nrc.nl/nieuws/2026/12/25/koning-willem-alexander-spreekt-zich-in-kersttoespraak-uit-over-ai-een-uitgestoken-hand-doet-meer-dan-duizend-digitale-duimpjes-a4944618",
+   "source": "NRC",
+   "sourceId": "bing-nl",
+   "category": "Overig",
+   "summary": "Kersttoespraak koning: Koning Willem-Alexander geeft in zijn kersttoespraak veel aandacht aan kunstmatige intelligentie, wijst op het klimaat en de natuur, en spreekt zich uit over een wereld zonder d ...",
+   "publishedAt": "2026-12-25T04:37:00Z",
+   "language": "nl",
+   "image": "https://www.bing.com/th?id=ONUT.ejH5kiPLfu-VIh_hdtUHHQ&pid=News",
+   "score": 13.66
   },
   {
    "id": "95c68ee57018",
@@ -1198,7 +860,7 @@
    "publishedAt": "2026-12-24T22:16:21Z",
    "language": "en",
    "image": null,
-   "score": 18.5,
+   "score": 18.49,
    "points": 115,
    "comments": 36
   },
@@ -1254,7 +916,7 @@
    "publishedAt": "2026-12-24T18:59:21Z",
    "language": "en",
    "image": null,
-   "score": 14.36
+   "score": 14.35
   },
   {
    "id": "98f16b913276",
@@ -1267,7 +929,7 @@
    "publishedAt": "2026-12-24T18:58:11Z",
    "language": "en",
    "image": null,
-   "score": 14.06
+   "score": 14.05
   },
   {
    "id": "e290a2b72f7c",
@@ -1319,7 +981,7 @@
    "publishedAt": "2026-12-24T18:54:27Z",
    "language": "en",
    "image": null,
-   "score": 14.35
+   "score": 14.34
   },
   {
    "id": "ce89f1417547",
@@ -1332,7 +994,7 @@
    "publishedAt": "2026-12-24T18:43:56Z",
    "language": "en",
    "image": null,
-   "score": 12.53
+   "score": 12.52
   },
   {
    "id": "605a16c6dc9b",
@@ -1345,7 +1007,7 @@
    "publishedAt": "2026-12-24T18:43:14Z",
    "language": "en",
    "image": null,
-   "score": 12.23
+   "score": 12.22
   },
   {
    "id": "e1315ca715a9",
@@ -1371,7 +1033,7 @@
    "publishedAt": "2026-12-24T18:33:29Z",
    "language": "en",
    "image": null,
-   "score": 11.91
+   "score": 11.9
   },
   {
    "id": "bb214bafbced",
@@ -1410,7 +1072,7 @@
    "publishedAt": "2026-12-24T18:00:43Z",
    "language": "en",
    "image": null,
-   "score": 11.84
+   "score": 11.83
   },
   {
    "id": "6d367b67e296",
@@ -1423,7 +1085,7 @@
    "publishedAt": "2026-12-24T18:00:00Z",
    "language": "en",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
-   "score": 15.04
+   "score": 15.03
   },
   {
    "id": "7c332bec9a91",
@@ -1451,7 +1113,20 @@
    "publishedAt": "2026-12-24T16:01:28Z",
    "language": "en",
    "image": null,
-   "score": 14.09
+   "score": 14.08
+  },
+  {
+   "id": "c076db483800",
+   "title": "Artificial General Intelligence (AGI)",
+   "url": "https://forbes.com/digital-assets/assets/artificial-general-intelligence-agi",
+   "source": "Forbes",
+   "sourceId": "bing-en",
+   "category": "Samenleving",
+   "summary": "Artificial General Intelligence is a global digital currency exchange offering cryptocurrency trading, advanced tools, and staking options for beginners and experts alike. Read more about this ...",
+   "publishedAt": "2026-12-24T16:00:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.42n6AGnNRYVgr_rP9g5Q6w&pid=News",
+   "score": 11.78
   },
   {
    "id": "030bc2c4c896",
@@ -1490,7 +1165,7 @@
    "publishedAt": "2026-12-24T13:08:03Z",
    "language": "en",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "score": 14.13
+   "score": 14.12
   },
   {
    "id": "22c048dda326",
@@ -1503,7 +1178,7 @@
    "publishedAt": "2026-12-24T12:47:51Z",
    "language": "en",
    "image": null,
-   "score": 19.19,
+   "score": 19.18,
    "points": 360,
    "comments": 224
   },
@@ -1518,7 +1193,20 @@
    "publishedAt": "2026-12-24T12:00:00Z",
    "language": "en",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "score": 13.69
+   "score": 13.68
+  },
+  {
+   "id": "b4eaaa614a08",
+   "title": "OpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference",
+   "url": "https://cnbc.com/video/2026/12/24/openai-resumes-testing-experimental-model-after-linking-ai-agents-rogue-behavior-to-human-interference.html",
+   "source": "CNBC",
+   "sourceId": "bing-en",
+   "category": "Onderzoek",
+   "summary": "CNBC's MacKenzie Sigalos reports on OpenAI’s reversal, failures in its internal safeguards, and the growing patchwork of state laws governing AI safety and accountability.",
+   "publishedAt": "2026-12-24T11:45:00Z",
+   "language": "en",
+   "image": null,
+   "score": 11.05
   },
   {
    "id": "d259095bd86a",
@@ -1531,7 +1219,7 @@
    "publishedAt": "2026-12-24T11:33:09Z",
    "language": "en",
    "image": null,
-   "score": 18.03,
+   "score": 18.02,
    "points": 1284,
    "comments": 757
   },
@@ -1575,6 +1263,19 @@
    "score": 15.74
   },
   {
+   "id": "9dfb926eb8c9",
+   "title": "Ben je bang dat AI je beroep overneemt? Dan praat je ongewenst werkgedrag sneller goed",
+   "url": "https://metronieuws.nl/geld-carriere/2026/12/ben-je-bang-dat-ai-je-beroep-overneemt-dan-praat-je-ongewenst-werkgedrag-sneller-goed",
+   "source": "Metro",
+   "sourceId": "bing-nl",
+   "category": "Samenleving",
+   "summary": "Kom jij weleens te laat op je werk? Of werk je misschien bewust een tandje langzamer? Werknemers die vrezen dat hun beroep door kunstmatige intelligentie (AI) verdwijnt, lijken eerder geneigd om dit s ...",
+   "publishedAt": "2026-12-24T10:27:00Z",
+   "language": "nl",
+   "image": "https://www.bing.com/th?id=ONUT.ls04rFiHA0SK6Lk7iT0u7A&pid=News",
+   "score": 10.49
+  },
+  {
    "id": "1b4114ac26e3",
    "title": "AI is giving people an extreme case of future shock",
    "url": "https://technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
@@ -1585,7 +1286,33 @@
    "publishedAt": "2026-12-24T10:00:00Z",
    "language": "en",
    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
-   "score": 14.84
+   "score": 14.83
+  },
+  {
+   "id": "fd32d1a738f7",
+   "title": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-rockets-time-high-amid-175058708.html",
+   "source": "Yahoo Finance",
+   "sourceId": "bing-en",
+   "category": "Producten",
+   "summary": "Anthropic also appears to be benefiting from the release of Claude Opus 5.6 and Sonnet 5.6—updated AI models that offer more efficient reasoning and coding without a large surge in token price. $2.1 ...",
+   "publishedAt": "2026-12-24T09:50:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.I_2-R8vv8xtcKOjDd704lg&pid=News",
+   "score": 12.81
+  },
+  {
+   "id": "e04f46585495",
+   "title": "OpenAI brengt experimenteel AI-systeem terug onder strenger toezicht na incident met autonome agenten",
+   "url": "https://msn.com/nl-nl/technologie/kunstmatige-intelligentie/openai-brengt-experimenteel-ai-systeem-terug-onder-strenger-toezicht-na-incident-met-autonome-agenten/ar-AA2khUkA",
+   "source": "Newsmonkey",
+   "sourceId": "bing-nl",
+   "category": "Onderzoek",
+   "summary": "In het kort OpenAI heeft aangekondigd een experimenteel AI-model voor interne doeleinden opnieuw te introduceren, maar nu onder veel strenger toezicht. Dit besluit volgt op een opmerkelijk incident. A ...",
+   "publishedAt": "2026-12-24T09:02:00Z",
+   "language": "nl",
+   "image": "https://www.bing.com/th?id=ONUT.n7L81m4_tVc-y0xLsig4rw&pid=News",
+   "score": 10.71
   },
   {
    "id": "33e0cc39564c",
@@ -1598,7 +1325,7 @@
    "publishedAt": "2026-12-24T06:45:15Z",
    "language": "en",
    "image": null,
-   "score": 14.93
+   "score": 14.92
   },
   {
    "id": "d0a3204a699b",
@@ -1614,6 +1341,32 @@
    "score": 14.56
   },
   {
+   "id": "e78c848ef503",
+   "title": "Anthropic Just Released 2 New Versions of Claude. Here’s Which One You Should Actually Use",
+   "url": "https://msn.com/en-us/news/other/anthropic-just-released-2-new-versions-of-claude-here-s-which-one-you-should-actually-use/ar-AA2kl8Mm",
+   "source": "Inc.",
+   "sourceId": "bing-en",
+   "category": "Producten",
+   "summary": "AI companies aren’t good at naming models. Here’s a guide to the various versions of Claude.",
+   "publishedAt": "2026-12-24T05:54:18Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.bnwek69QRVJfwv6qKJAQ-w&pid=News",
+   "score": 12.32
+  },
+  {
+   "id": "105e66da86fc",
+   "title": "OpenAI opent kantoor in Amsterdam",
+   "url": "https://bnr.nl/nieuws/tech-innovatie/10617797/openai-opent-kantoor-in-amsterdam",
+   "source": "BNR Nieuwsradio",
+   "sourceId": "bing-nl",
+   "category": "Overig",
+   "summary": "Het kantoor wordt volgens het uitreksel van de Kamer van Koophandel gebruikt voor consultancy, het beheer van ‘computerfaciliteiten’ en het ontwerpen van ...",
+   "publishedAt": "2026-12-24T02:26:00Z",
+   "language": "nl",
+   "image": "https://www.bing.com/th?id=ONUT.CnHjt6RfPNIbeMZS40lyhw&pid=News",
+   "score": 9.88
+  },
+  {
    "id": "fa035a94507e",
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
@@ -1624,7 +1377,20 @@
    "publishedAt": "2026-12-23T22:19:38Z",
    "language": "en",
    "image": null,
-   "score": 11.28
+   "score": 11.27
+  },
+  {
+   "id": "5da03c1126ee",
+   "title": "WA parent sues Google over Gemini AI chatbot collecting student data",
+   "url": "https://seattletimes.com/business/technology/wa-parent-sues-google-over-gemini-ai-chatbot-collecting-student-data",
+   "source": "The Seattle Times",
+   "sourceId": "bing-en",
+   "category": "Producten",
+   "summary": "Days after a $1 billion FTC settlement, a Fife Public Schools parent is suing Google over how it collects and uses Washington students' data.",
+   "publishedAt": "2026-12-23T22:01:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.-YUKnpmu5BCrn_roeAEJiA&pid=News",
+   "score": 10.83
   },
   {
    "id": "ed787b969499",
@@ -1652,7 +1418,7 @@
    "publishedAt": "2026-12-23T19:56:25Z",
    "language": "en",
    "image": null,
-   "score": 13.08,
+   "score": 13.07,
    "points": 220,
    "comments": 110
   },
@@ -1667,7 +1433,7 @@
    "publishedAt": "2026-12-23T19:26:21Z",
    "language": "en",
    "image": null,
-   "score": 17.62,
+   "score": 17.61,
    "points": 575,
    "comments": 232
   },

@@ -275,12 +275,13 @@
     const counts = new Map();
     scoped.forEach((item) => counts.set(item.category, (counts.get(item.category) || 0) + 1));
     const total = scoped.length;
-    const html = CATEGORIES.map((cat) => {
-      const n = cat === 'Alles' ? total : (counts.get(cat) || 0);
-      const active = state.category === cat;
-      return `<button class="chip${active ? ' is-active' : ''}" type="button" data-cat="${esc(cat)}"
-        aria-pressed="${active}"${n === 0 && !active ? ' disabled' : ''}>${esc(cat)}<span class="n">${n}</span></button>`;
-    }).join('');
+    const html = CATEGORIES.filter((cat) => cat === 'Alles' || cat === state.category || (counts.get(cat) || 0) > 0)
+      .map((cat) => {
+        const n = cat === 'Alles' ? total : (counts.get(cat) || 0);
+        const active = state.category === cat;
+        return `<button class="chip${active ? ' is-active' : ''}" type="button" data-cat="${esc(cat)}"
+          aria-pressed="${active}"${n === 0 && !active ? ' disabled' : ''}>${esc(cat)}<span class="n">${n}</span></button>`;
+      }).join('');
     els.categoryChips.innerHTML = html;
   }
 

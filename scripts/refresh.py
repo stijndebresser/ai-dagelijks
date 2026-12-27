@@ -105,16 +105,18 @@ SOURCES = [
         "homepage": "https://arxiv.org/list/cs.AI/recent",
     },
     {
-        "id": "googlenews-nl", "name": "Google Nieuws NL", "weight": 0.55, "lang": "nl",
-        "type": "googlenews", "limit": 30,
-        "url": "https://news.google.com/rss/search?q=%22kunstmatige+intelligentie%22+OR+%22generatieve+AI%22+OR+AI-chatbot+OR+OpenAI+when:2d&hl=nl&gl=NL&ceid=NL:nl",
-        "homepage": "https://news.google.com/",
+        "id": "bing-nl", "name": "Bing Nieuws NL", "weight": 0.65, "lang": "nl",
+        "type": "bing", "limit": 28,
+        "queries": ["kunstmatige intelligentie", "generatieve AI", "OpenAI AI"],
+        "url": "https://www.bing.com/news/search?q=kunstmatige+intelligentie&format=rss&setlang=nl&cc=NL",
+        "homepage": "https://www.bing.com/news/search?q=kunstmatige+intelligentie",
     },
     {
-        "id": "googlenews-en", "name": "Google News", "weight": 0.55, "lang": "en",
-        "type": "googlenews", "limit": 30,
-        "url": "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+OpenAI+OR+Anthropic+OR+%22generative+AI%22+OR+Google+Gemini+when:2d&hl=en-US&gl=US&ceid=US:en",
-        "homepage": "https://news.google.com/",
+        "id": "bing-en", "name": "Bing News", "weight": 0.65, "lang": "en",
+        "type": "bing", "limit": 32,
+        "queries": ["artificial intelligence", "OpenAI", "Anthropic Claude", "Google Gemini AI"],
+        "url": "https://www.bing.com/news/search?q=artificial+intelligence&format=rss&setlang=en&cc=US",
+        "homepage": "https://www.bing.com/news/search?q=artificial+intelligence",
     },
     {
         "id": "hackernews", "name": "Hacker News", "weight": 0.85, "lang": "en",
@@ -341,8 +343,9 @@ def score_item(item: dict, age_hours: float, position: int, source_weight: float
 # Feedparsers
 # ---------------------------------------------------------------------------
 def child(el: ET.Element, name: str) -> ET.Element | None:
+    target = name.lower()
     for c in el:
-        if local_name(c.tag) == name:
+        if local_name(c.tag).lower() == target:
             return c
     return None
 
@@ -457,39 +460,57 @@ def parse_feed(raw: bytes, cfg: dict) -> list[dict]:
     return out
 
 
-def fetch_google_news(cfg: dict) -> list[dict]:
-    root = ET.fromstring(sanitize_xml(fetch(cfg["url"])))
+def fetch_bing(cfg: dict) -> list[dict]:
+    """Bing News RSS: directe artikellinks, samenvatting en soms een beeld."""
     out: list[dict] = []
-    for position, entry in enumerate(e for e in root.iter() if local_name(e.tag) == "item"):
-        title = strip_html(child_text(entry, "title"))
-        publisher = strip_html(child_text(entry, "source"))
-        if publisher and title.endswith(" - " + publisher):
-            title = title[: -(len(publisher) + 3)].strip()
-        elif " - " in title:
-            head, _, tail = title.rpartition(" - ")
-            if len(tail) < 40 and len(head) > 15:
-                title = head.strip()
-                publisher = publisher or tail.strip()
-        link = child_text(entry, "link")
-        published = parse_date(child_text(entry, "pubDate"))
-        if not title or not link or published is None:
-            continue
-        age_hours = (NOW - published).total_seconds() / 3600
-        if age_hours > MAX_AGE_HOURS or age_hours < -FUTURE_TOLERANCE_HOURS:
-            continue
-        out.append({
-            "title": title,
-            "url": clean_url(link) or link.strip(),
-            "summary": "",
-            "published": published,
-            "image": None,
-            "publisher": publisher or cfg["name"],
-            "age_hours": max(0.0, age_hours),
-            "position": position,
+    queries = cfg.get("queries") or [cfg["name"]]
+    per_query = max(8, cfg.get("limit", 30) // max(1, len(queries)) + 4)
+    for qi, query in enumerate(queries):
+        params = urllib.parse.urlencode({
+            "q": query, "format": "rss", "setlang": cfg["lang"],
+            "cc": "NL" if cfg["lang"] == "nl" else "US",
         })
-        if len(out) >= cfg.get("limit", 30):
-            break
-    return out
+        root = ET.fromstring(sanitize_xml(fetch(f"https://www.bing.com/news/search?{params}")))
+        count = 0
+        for position, entry in enumerate(e for e in root.iter() if local_name(e.tag).lower() == "item"):
+            title = strip_html(child_text(entry, "title"))
+            publisher = re.sub(r"\s+on MSN$", "", strip_html(child_text(entry, "Source")))
+            if publisher:
+                for sep in (" | ", " - "):
+                    suffix = sep + publisher
+                    if title.endswith(suffix):
+                        title = title[: -len(suffix)].strip()
+                        break
+            link = child_text(entry, "link")
+            if "bing.com/news/apiclick" in link:
+                qs = urllib.parse.parse_qs(urllib.parse.urlsplit(link).query)
+                link = (qs.get("url") or [""])[0] or link
+            published = parse_date(child_text(entry, "pubDate"))
+            if not title or not link or published is None:
+                continue
+            age_hours = (NOW - published).total_seconds() / 3600
+            if age_hours > MAX_AGE_HOURS or age_hours < -FUTURE_TOLERANCE_HOURS:
+                continue
+            image = child_text(entry, "Image")
+            if not is_good_image(image):
+                image = None
+            elif image.startswith("http://"):
+                image = "https://" + image[len("http://"):]
+            out.append({
+                "title": title,
+                "url": clean_url(link) or link.strip(),
+                "summary": summarize(child_text(entry, "description")),
+                "published": published,
+                "image": image,
+                "publisher": publisher or cfg["name"],
+                "age_hours": max(0.0, age_hours),
+                "position": qi * 100 + position,
+            })
+            count += 1
+            if count >= per_query:
+                break
+    out.sort(key=lambda i: i["published"], reverse=True)
+    return out[: cfg.get("limit", 30)]
 
 
 def fetch_hn(cfg: dict) -> list[dict]:
@@ -558,8 +579,8 @@ def collect() -> tuple[list[dict], list[dict], list[dict]]:
         try:
             if cfg["type"] == "hn":
                 items = fetch_hn(cfg)
-            elif cfg["type"] == "googlenews":
-                items = fetch_google_news(cfg)
+            elif cfg["type"] == "bing":
+                items = fetch_bing(cfg)
             else:
                 items = parse_feed(fetch(cfg["url"]), cfg)
             status = "ok"
@@ -578,7 +599,7 @@ def collect() -> tuple[list[dict], list[dict], list[dict]]:
             item["sourceId"] = cfg["id"]
             item["source"] = publisher or cfg["name"]
             item["language"] = cfg["lang"]
-            item["priority"] = 2 if cfg["type"] == "googlenews" else (1 if cfg["type"] == "hn" else 0)
+            item["priority"] = 2 if cfg["type"] == "bing" else (1 if cfg["type"] == "hn" else 0)
             item["sourceWeight"] = cfg["weight"]
             item["score"] = score_item(item, item["age_hours"], item.get("position", 0), cfg["weight"])
             item["category"] = classify(item["title"], item.get("summary", ""))
@@ -625,7 +646,7 @@ def dedupe(items: list[dict]) -> list[dict]:
 
     for item in ordered:
         url = item["url"]
-        if "news.google.com" not in url and url in seen_urls:
+        if url in seen_urls:
             continue
         norm = normalize_title(item["title"])
         if len(norm) < 12 or norm in seen_titles:
@@ -648,8 +669,7 @@ def dedupe(items: list[dict]) -> list[dict]:
         item["_norm"] = norm
         item["_tokens"] = tokens
         seen_titles.add(norm)
-        if "news.google.com" not in url:
-            seen_urls.add(url)
+        seen_urls.add(url)
         kept.append(item)
     return kept
 
