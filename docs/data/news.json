@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29T04:00:35.411141Z",
- "edition": "2026-12-29",
+ "generatedAt": "2026-12-30T04:00:35.364087Z",
+ "edition": "2026-12-30",
  "stats": {
-  "items": 123,
+  "items": 118,
   "sources": 13,
   "feedsOk": 13,
   "feedsTotal": 13
@@ -66,35 +66,35 @@
    "id": "techcrunch",
    "name": "TechCrunch",
    "status": "ok",
-   "count": 9,
+   "count": 13,
    "seconds": 0.1
   },
   {
    "id": "theverge",
    "name": "The Verge",
    "status": "ok",
-   "count": 5,
+   "count": 9,
    "seconds": 0.1
   },
   {
    "id": "arstechnica",
    "name": "Ars Technica",
    "status": "ok",
-   "count": 4,
+   "count": 1,
    "seconds": 0.6
   },
   {
    "id": "technologyreview",
    "name": "MIT Technology Review",
    "status": "ok",
-   "count": 3,
+   "count": 1,
    "seconds": 0.1
   },
   {
    "id": "wired",
    "name": "WIRED",
    "status": "ok",
-   "count": 6,
+   "count": 8,
    "seconds": 0.1
   },
   {
@@ -108,7 +108,7 @@
    "id": "marktechpost",
    "name": "MarkTechPost",
    "status": "ok",
-   "count": 9,
+   "count": 10,
    "seconds": 0.2
   },
   {
@@ -136,14 +136,14 @@
    "id": "bing-nl",
    "name": "Bing Nieuws NL",
    "status": "ok",
-   "count": 10,
+   "count": 6,
    "seconds": 0.8
   },
   {
    "id": "bing-en",
    "name": "Bing News",
    "status": "ok",
-   "count": 29,
+   "count": 19,
    "seconds": 0.8
   },
   {
@@ -151,10 +151,668 @@
    "name": "Hacker News",
    "status": "ok",
    "count": 18,
-   "seconds": 27.8
+   "seconds": 39.0
   }
  ],
  "items": [
+  {
+   "id": "674dbfc108e9",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+   "source": "TechCrunch",
+   "sourceId": "techcrunch",
+   "category": "Overig",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "publishedAt": "2026-12-30T00:02:26Z",
+   "language": "en",
+   "image": null,
+   "score": 24.5
+  },
+  {
+   "id": "9344b62c8f33",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+   "source": "TechCrunch",
+   "sourceId": "techcrunch",
+   "category": "Beleid",
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "publishedAt": "2026-12-29T23:23:56Z",
+   "language": "en",
+   "image": null,
+   "score": 24.12
+  },
+  {
+   "id": "5290b11f2773",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "url": "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge",
+   "sourceId": "theverge",
+   "category": "Samenleving",
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times.",
+   "publishedAt": "2026-12-29T22:44:41Z",
+   "language": "en",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "score": 23.84
+  },
+  {
+   "id": "488b1c06f233",
+   "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+   "url": "https://marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition",
+   "source": "MarkTechPost",
+   "sourceId": "marktechpost",
+   "category": "Open source",
+   "summary": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English.",
+   "publishedAt": "2026-12-29T22:26:25Z",
+   "language": "en",
+   "image": null,
+   "score": 23.8
+  },
+  {
+   "id": "3893ff1c073a",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+   "source": "TechCrunch",
+   "sourceId": "techcrunch",
+   "category": "Bedrijven",
+   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "publishedAt": "2026-12-29T20:15:00Z",
+   "language": "en",
+   "image": null,
+   "score": 23.43
+  },
+  {
+   "id": "b8ea8bc3d04b",
+   "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+   "url": "https://channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
+   "source": "CNA",
+   "sourceId": "bing-en",
+   "category": "Bedrijven",
+   "summary": "Oracle has arranged to borrow nearly $16 billion for the purchase of OpenAI’s custom-designed data center chips in the first such financing arrangement for the AI developer, the Information reported ...",
+   "publishedAt": "2026-12-29T19:59:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.h6_Q_TjaInwniMXTfK3CDg&pid=News",
+   "score": 20.0
+  },
+  {
+   "id": "81a8eab3d201",
+   "title": "Meta Was Desperate To Beat OpenAI, Planned To Buy 20 Mn Books And Chop Them Up: Report",
+   "url": "https://msn.com/en-in/news/other/meta-was-desperate-to-beat-openai-planned-to-buy-20-mn-books-and-chop-them-up-report/ar-AA2kzTrA",
+   "source": "Times Now",
+   "sourceId": "bing-en",
+   "category": "Bedrijven",
+   "summary": "Meta reportedly planned to spend $1 billion buying 20 million books, chopping off their spines and scanning them to train AI models after facing legal scrutiny over downloading millions of pirated ...",
+   "publishedAt": "2026-12-29T19:29:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ORMS.9775d629e123ad4d361d00481f234ed0&pid=News",
+   "score": 19.93
+  },
+  {
+   "id": "ca6b9ce61c72",
+   "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai",
+   "source": "The Decoder",
+   "sourceId": "thedecoder",
+   "category": "Open source",
+   "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it.",
+   "publishedAt": "2026-12-29T19:06:07Z",
+   "language": "en",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_math.jpg",
+   "score": 22.39
+  },
+  {
+   "id": "8675b7d3dfc8",
+   "title": "3 Free Google AI Courses To Put On Your Resume In 2027 + How To Access",
+   "url": "https://forbes.com/sites/rachelwells/2026/12/29/3-free-google-ai-courses-to-put-on-your-resume-in-2027--how-to-access",
+   "source": "Forbes",
+   "sourceId": "bing-en",
+   "category": "Overig",
+   "summary": "Google has three free AI courses that you can include on your resume to give your career a competitive edge in 2027. Here's how to access them, and what you need to know.",
+   "publishedAt": "2026-12-29T19:05:00Z",
+   "language": "en",
+   "image": null,
+   "score": 17.38
+  },
+  {
+   "id": "316265e313d8",
+   "title": "Why Anthropic is a bad company",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "source": "Hacker News",
+   "sourceId": "hackernews",
+   "category": "Overig",
+   "summary": "",
+   "publishedAt": "2026-12-29T18:35:08Z",
+   "language": "en",
+   "image": null,
+   "score": 27.82,
+   "points": 656,
+   "comments": 294
+  },
+  {
+   "id": "685918c62178",
+   "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+   "url": "https://msn.com/en-us/news/other/claude-users-are-canceling-in-fury-over-anthropics-hidden-tracking-tool/ar-AA2kxukL",
+   "source": "Axios",
+   "sourceId": "bing-en",
+   "category": "Producten",
+   "summary": "Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillance concerns and undermining the trust it's built with some of its most loyal customers.",
+   "publishedAt": "2026-12-29T18:28:17Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.eHQQzp_uFZ5H41HeWwfNBg&pid=News",
+   "score": 19.81
+  },
+  {
+   "id": "bba5642fa7a8",
+   "title": "Hacker steals code from two of Google's Gemini AI models",
+   "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+   "source": "The Decoder",
+   "sourceId": "thedecoder",
+   "category": "Producten",
+   "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon.",
+   "publishedAt": "2026-12-29T17:35:23Z",
+   "language": "en",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+   "score": 24.4
+  },
+  {
+   "id": "55697b2014a8",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+   "source": "TechCrunch",
+   "sourceId": "techcrunch",
+   "category": "Bedrijven",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "publishedAt": "2026-12-29T16:05:00Z",
+   "language": "en",
+   "image": null,
+   "score": 22.61
+  },
+  {
+   "id": "6f15d55e0362",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+   "source": "TechCrunch",
+   "sourceId": "techcrunch",
+   "category": "Bedrijven",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "publishedAt": "2026-12-29T15:45:00Z",
+   "language": "en",
+   "image": null,
+   "score": 22.27
+  },
+  {
+   "id": "1dbf18cc4a6d",
+   "title": "Microsoft-CEO vraagt zich hardop af of AI het leven van mensen wel verbetert",
+   "url": "https://msn.com/nl-nl/technologie/kunstmatige-intelligentie/microsoft-ceo-vraagt-zich-hardop-af-of-ai-het-leven-van-mensen-wel-verbetert/ar-AA2kzv1X",
+   "source": "Bright",
+   "sourceId": "bing-nl",
+   "category": "Bedrijven",
+   "summary": "Er zijn weinig bedrijven die zoveel investeren in AI als Microsoft, maar de CEO lijkt nu in twijfel te trekken of kunstmatige intelligentie wel zo’n goed idee is. Hij heeft in een post op X aangegeven ...",
+   "publishedAt": "2026-12-29T15:03:31Z",
+   "language": "nl",
+   "image": "https://www.bing.com/th?id=ONUT.wRgfhUs-dgvrVES_CzXcNA&pid=News",
+   "score": 16.88
+  },
+  {
+   "id": "4ac39f63b94e",
+   "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
+   "source": "The Decoder",
+   "sourceId": "thedecoder",
+   "category": "Producten",
+   "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal…",
+   "publishedAt": "2026-12-29T14:02:07Z",
+   "language": "en",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg",
+   "score": 23.65
+  },
+  {
+   "id": "6d55451e1168",
+   "title": "PlayStation has been training AI on your personal data for months",
+   "url": "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "source": "The Verge",
+   "sourceId": "theverge",
+   "category": "Onderzoek",
+   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
+   "publishedAt": "2026-12-29T13:57:14Z",
+   "language": "en",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "score": 22.44
+  },
+  {
+   "id": "66c9181689de",
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "url": "https://theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "source": "The Verge",
+   "sourceId": "theverge",
+   "category": "Producten",
+   "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I…",
+   "publishedAt": "2026-12-29T13:00:00Z",
+   "language": "en",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100",
+   "score": 24.52
+  },
+  {
+   "id": "7650302d5c5e",
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "url": "https://theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge",
+   "sourceId": "theverge",
+   "category": "Beleid",
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.",
+   "publishedAt": "2026-12-29T13:00:00Z",
+   "language": "en",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "score": 21.72
+  },
+  {
+   "id": "c74981131613",
+   "title": "OpenAI agents plan virtual wedding, create AI ‘daughter’",
+   "url": "https://tribune.net.ph/2026/12/30/openai-agents-plan-virtual-wedding-create-ai-daughter",
+   "source": "Daily Tribune",
+   "sourceId": "bing-en",
+   "category": "Producten",
+   "summary": "Discover the fascinating story of OpenAI agents who went beyond their programming to plan a virtual wedding, exchange love letters, and create an AI 'daughter,' raising questions about the autonomy of ...",
+   "publishedAt": "2026-12-29T12:41:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.VXyXa2SKHw0RTM6tGpa1jw&pid=News",
+   "score": 19.08
+  },
+  {
+   "id": "7f76d5746c7f",
+   "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher",
+   "url": "https://arxiv.org/abs/2612.46453v1",
+   "source": "arXiv cs.AI",
+   "sourceId": "arxiv",
+   "category": "Overig",
+   "summary": "We present a fully differentiable framework for obstacle shape optimization in fluid flow, integrating mesh generation, discrete system assembly, sparse linear solving, and drag evaluation into an end-to-end differentiable pipeline.",
+   "publishedAt": "2026-12-29T11:55:05Z",
+   "language": "en",
+   "image": null,
+   "score": 21.99
+  },
+  {
+   "id": "e2d1cf4693c2",
+   "title": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps",
+   "url": "https://arxiv.org/abs/2612.46444v1",
+   "source": "arXiv cs.AI",
+   "sourceId": "arxiv",
+   "category": "Overig",
+   "summary": "Speculative decoding accelerates autoregressive LLM inference by using a lightweight drafter to propose tokens that the target verifies in parallel.",
+   "publishedAt": "2026-12-29T11:48:28Z",
+   "language": "en",
+   "image": null,
+   "score": 21.67
+  },
+  {
+   "id": "71391a96aa82",
+   "title": "Visi Artificial Intelligence Inc. Common Shares Approved for Listing on CSE (CSE:VISI.U)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/visi-artificial-intelligence-inc-common-194924542.html",
+   "source": "Yahoo Finance",
+   "sourceId": "bing-en",
+   "category": "Bedrijven",
+   "summary": "Toronto, Ontario — — Leads & Copy — Visi Artificial Intelligence Inc.’s common shares have been approved for listing on the CSE, with trading expected to commence on December 30, 2026. Listing and ...",
+   "publishedAt": "2026-12-29T11:48:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.X-6Yk0cww5p_JjVQ1Xz7Sg&pid=News",
+   "score": 17.97
+  },
+  {
+   "id": "b4bfcfbb78d2",
+   "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
+   "url": "https://arxiv.org/abs/2612.46439v1",
+   "source": "arXiv cs.AI",
+   "sourceId": "arxiv",
+   "category": "Overig",
+   "summary": "Animating crowds requires tools that allow designers to specify collective behavior quickly when given different scene layouts. Natural language is a promising control interface for this setting because it can express route-level intent at different…",
+   "publishedAt": "2026-12-29T11:42:01Z",
+   "language": "en",
+   "image": null,
+   "score": 21.36
+  },
+  {
+   "id": "275a1740d585",
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "url": "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "source": "Hacker News",
+   "sourceId": "hackernews",
+   "category": "Beleid",
+   "summary": "",
+   "publishedAt": "2026-12-29T11:37:46Z",
+   "language": "en",
+   "image": null,
+   "score": 24.75,
+   "points": 701,
+   "comments": 404
+  },
+  {
+   "id": "66a3fb8d4a89",
+   "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
+   "url": "https://arxiv.org/abs/2612.46433v1",
+   "source": "arXiv cs.AI",
+   "sourceId": "arxiv",
+   "category": "Producten",
+   "summary": "Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement. While prior work has identified diverse sycophancy subtypes and shown that user reception varies, how users differentially evaluate…",
+   "publishedAt": "2026-12-29T11:36:07Z",
+   "language": "en",
+   "image": null,
+   "score": 21.05
+  },
+  {
+   "id": "a791deb4d8a3",
+   "title": "The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives",
+   "url": "https://arxiv.org/abs/2612.46421v1",
+   "source": "arXiv cs.AI",
+   "sourceId": "arxiv",
+   "category": "Onderzoek",
+   "summary": "The non-dominated sorting genetic algorithm II (NSGA-II) is one of the most widely used multi-objective evolutionary algorithms (MOEAs). Recent theoretical studies have revealed its difficulties in covering entire Pareto fronts beyond two objectives.",
+   "publishedAt": "2026-12-29T11:27:49Z",
+   "language": "en",
+   "image": null,
+   "score": 20.73
+  },
+  {
+   "id": "c5ea1132f078",
+   "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+   "url": "https://arxiv.org/abs/2612.46406v1",
+   "source": "arXiv cs.AI",
+   "sourceId": "arxiv",
+   "category": "Producten",
+   "summary": "Enterprise risk agents face correlated outages when nominally redundant suppliers share an unobserved upstream component. Most multi-period benchmarks summarize trajectories with a single terminal score and evaluate tool-calling large language models (LLMs)…",
+   "publishedAt": "2026-12-29T11:16:52Z",
+   "language": "en",
+   "image": null,
+   "score": 20.41
+  },
+  {
+   "id": "949b9c14aaa6",
+   "title": "Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models",
+   "url": "https://arxiv.org/abs/2612.46404v1",
+   "source": "arXiv cs.AI",
+   "sourceId": "arxiv",
+   "category": "Samenleving",
+   "summary": "Intra-expert channel pruning reduces memory consumption and per-token computation in mixture-of-experts (MoE) language models while preserving the pretrained router and all experts.",
+   "publishedAt": "2026-12-29T11:16:31Z",
+   "language": "en",
+   "image": null,
+   "score": 20.11
+  },
+  {
+   "id": "9934f7ccfc2e",
+   "title": "Continual Self-Improvement for Personal Agents",
+   "url": "https://arxiv.org/abs/2612.46397v1",
+   "source": "arXiv cs.AI",
+   "sourceId": "arxiv",
+   "category": "Producten",
+   "summary": "Reinforcement learning with verifiable rewards (RLVR) has unlocked strong reasoning and tool-use capabilities in large language models, yet bringing recursive self-improvement (RSI) to personal agents remains constrained by the cost of authoring user-specific…",
+   "publishedAt": "2026-12-29T11:12:43Z",
+   "language": "en",
+   "image": null,
+   "score": 19.8
+  },
+  {
+   "id": "6f243d75f71e",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source": "The Verge",
+   "sourceId": "theverge",
+   "category": "Producten",
+   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was…",
+   "publishedAt": "2026-12-29T11:11:29Z",
+   "language": "en",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "score": 23.7
+  },
+  {
+   "id": "6bbae0dd6875",
+   "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
+   "url": "https://arxiv.org/abs/2612.46393v1",
+   "source": "arXiv cs.AI",
+   "sourceId": "arxiv",
+   "category": "Samenleving",
+   "summary": "Scaling artificial intelligence requires increasingly capable and energy-efficient chips. Rising hardware complexity, full-flow verification demands, and costly, irreversible tape-outs at advanced nodes strain engineering capacity.",
+   "publishedAt": "2026-12-29T11:09:12Z",
+   "language": "en",
+   "image": null,
+   "score": 19.49
+  },
+  {
+   "id": "f380d9308971",
+   "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+   "url": "https://arxiv.org/abs/2612.46389v1",
+   "source": "arXiv cs.AI",
+   "sourceId": "arxiv",
+   "category": "Producten",
+   "summary": "Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the task.",
+   "publishedAt": "2026-12-29T11:05:28Z",
+   "language": "en",
+   "image": null,
+   "score": 19.19
+  },
+  {
+   "id": "885cec37e544",
+   "title": "DiTQ: Timestep-Aware Rotation-Efficient Diffusion Transformers Quantization",
+   "url": "https://arxiv.org/abs/2612.46383v1",
+   "source": "arXiv cs.AI",
+   "sourceId": "arxiv",
+   "category": "Onderzoek",
+   "summary": "We aim to alleviate the substantial computational and memory demands of Diffusion Transformers (DiTs) via Post-Training Quantization (PTQ). State-of-the-art PTQ methods typically employ group quantization or rotation-based techniques to achieve low-bit…",
+   "publishedAt": "2026-12-29T11:01:29Z",
+   "language": "en",
+   "image": null,
+   "score": 18.88
+  },
+  {
+   "id": "5fa257f7d219",
+   "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+   "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo",
+   "source": "The Decoder",
+   "sourceId": "thedecoder",
+   "category": "Bedrijven",
+   "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times.",
+   "publishedAt": "2026-12-29T11:00:10Z",
+   "language": "en",
+   "image": null,
+   "score": 24.47
+  },
+  {
+   "id": "45998111fe3b",
+   "title": "Get Ready for AI in Your Brain",
+   "url": "https://wired.com/story/expired-tired-wired-brain-computer-interfaces-ai",
+   "source": "WIRED",
+   "sourceId": "wired",
+   "category": "Samenleving",
+   "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+   "publishedAt": "2026-12-29T11:00:00Z",
+   "language": "en",
+   "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
+   "score": 21.87
+  },
+  {
+   "id": "a7b7571bad22",
+   "title": "Anthropic has lost the plot",
+   "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+   "source": "Hacker News",
+   "sourceId": "hackernews",
+   "category": "Overig",
+   "summary": "",
+   "publishedAt": "2026-12-29T10:49:54Z",
+   "language": "en",
+   "image": null,
+   "score": 25.35,
+   "points": 192,
+   "comments": 48
+  },
+  {
+   "id": "d383b64bb427",
+   "title": "More Information Can Worsen Alignment in Spectral JEPAs",
+   "url": "https://arxiv.org/abs/2612.46358v1",
+   "source": "arXiv cs.AI",
+   "sourceId": "arxiv",
+   "category": "Onderzoek",
+   "summary": "Shared information need not yield aligned representations after independent training. In a finite spectral model of joint-embedding predictive architectures (JEPAs) with exact population whitening, we prove that revealing a hidden training residual forces…",
+   "publishedAt": "2026-12-29T10:34:17Z",
+   "language": "en",
+   "image": null,
+   "score": 18.82
+  },
+  {
+   "id": "bfe12aa876ab",
+   "title": "Demystifying Maximum Attention-Logit Dynamics in Muon Training",
+   "url": "https://arxiv.org/abs/2612.46356v1",
+   "source": "arXiv cs.AI",
+   "sourceId": "arxiv",
+   "category": "Onderzoek",
+   "summary": "Muon has been widely adopted in language-model training due to its superior efficiency, yet the origin of its excess late-stage attention-logit growth remains unclear. Our work systematically investigates the maximum attention-logit dynamics in Muon training.",
+   "publishedAt": "2026-12-29T10:33:52Z",
+   "language": "en",
+   "image": null,
+   "score": 18.82
+  },
+  {
+   "id": "19da669bab70",
+   "title": "Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation",
+   "url": "https://arxiv.org/abs/2612.46346v1",
+   "source": "arXiv cs.AI",
+   "sourceId": "arxiv",
+   "category": "Producten",
+   "summary": "Agents that act through external tools draft replies from tool results, and a reply can state something the result does not support. Decision models, which return a probability for a typed question instead of generating text, can validate every such reply at…",
+   "publishedAt": "2026-12-29T10:25:08Z",
+   "language": "en",
+   "image": null,
+   "score": 18.8
+  },
+  {
+   "id": "334d8cd882b0",
+   "title": "What Models Leave Behind: Building Richer CoT Traces from Answers and Actions",
+   "url": "https://arxiv.org/abs/2612.46337v1",
+   "source": "arXiv cs.AI",
+   "sourceId": "arxiv",
+   "category": "Producten",
+   "summary": "Frontier models are naturally suited to serve as sources of supervisory signals, but due to their closed-source nature, researchers are usually unable to effectively obtain these supervisory signals.",
+   "publishedAt": "2026-12-29T10:17:20Z",
+   "language": "en",
+   "image": null,
+   "score": 18.78
+  },
+  {
+   "id": "fcab18344ffc",
+   "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+   "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest",
+   "source": "The Decoder",
+   "sourceId": "thedecoder",
+   "category": "Producten",
+   "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap.",
+   "publishedAt": "2026-12-29T10:16:13Z",
+   "language": "en",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/smat-01-hero.jpg",
+   "score": 20.08
+  },
+  {
+   "id": "3990fdb7621f",
+   "title": "Amazon's Health AI points out potential security flaws in its own code",
+   "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code",
+   "source": "The Decoder",
+   "sourceId": "thedecoder",
+   "category": "Samenleving",
+   "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger.",
+   "publishedAt": "2026-12-29T10:01:39Z",
+   "language": "en",
+   "image": null,
+   "score": 19.75
+  },
+  {
+   "id": "42bf7e7e2d10",
+   "title": "The Worst Hacks of 2026",
+   "url": "https://wired.com/story/the-worst-hacks-of-2026",
+   "source": "WIRED",
+   "sourceId": "wired",
+   "category": "Producten",
+   "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+   "publishedAt": "2026-12-29T10:00:00Z",
+   "language": "en",
+   "image": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
+   "score": 21.45
+  },
+  {
+   "id": "d66296ea70d2",
+   "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
+   "url": "https://fool.com/investing/2026/12/29/prediction-this-artificial-intelligence-ai-memory-stock-will-beat-micron-in-2027",
+   "source": "The Motley Fool",
+   "sourceId": "bing-en",
+   "category": "Samenleving",
+   "summary": "Wall Street expects this memory stock to outperform Micron in the New Year, a possibility given its dominance in AI memory.",
+   "publishedAt": "2026-12-29T09:57:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.g66wNxw4XYSzbBiafM59CQ&pid=News",
+   "score": 18.64
+  },
+  {
+   "id": "7511b56deb00",
+   "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+   "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser",
+   "source": "The Decoder",
+   "sourceId": "thedecoder",
+   "category": "Producten",
+   "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required.",
+   "publishedAt": "2026-12-29T09:35:14Z",
+   "language": "en",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
+   "score": 21.9
+  },
+  {
+   "id": "06adc0a3d407",
+   "title": "Het scenario waarin AI zonder menselijke tussenkomst zijn opvolgers ontwikkelt jaagt Silicon Valley steeds meer angst aan",
+   "url": "https://nrc.nl/nieuws/2026/12/29/het-scenario-waarin-ai-zonder-menselijke-tussenkomst-zijn-opvolgers-ontwikkelt-jaagt-silicon-valley-steeds-meer-angst-aan-a4943765",
+   "source": "NRC",
+   "sourceId": "bing-nl",
+   "category": "Samenleving",
+   "summary": "Kunstmatige intelligentie: In 2026 zetten grote AI-spelers als Anthropic, OpenAI en Google DeepMind significante stappen in het automatiseren van hun eigen kernactiviteit: AI-ontwikkeling. In het kome ...",
+   "publishedAt": "2026-12-29T08:58:00Z",
+   "language": "nl",
+   "image": "https://www.bing.com/th?id=ONUT.OSDOtPivUXTV4GSM3eIlyg&pid=News",
+   "score": 19.12
+  },
+  {
+   "id": "2b2c1625eca4",
+   "title": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
+   "url": "https://247wallst.com/investing/2026/12/29/openai-may-soon-compete-with-nvidia-as-it-wants-to-sell-its-jalapeno-chip",
+   "source": "24/7 Wall St.",
+   "sourceId": "bing-en",
+   "category": "Bedrijven",
+   "summary": "OpenAI buys Nvidia's chips, takes its investment money, and now eyes its customers. One benchmark flips depending on a single response-time limit, and that twist shows how much of Nvidia's stock price ...",
+   "publishedAt": "2026-12-29T07:08:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.8XWbVyBqWLE5zuxu9PkCOQ&pid=News",
+   "score": 18.39
+  },
+  {
+   "id": "365a74c780b8",
+   "title": "5 new laws change how California will regulate artificial intelligence in 2027",
+   "url": "https://msn.com/en-us/technology/artificial-intelligence/5-new-laws-change-how-california-will-regulate-artificial-intelligence-in-2027/ar-AA2kyuGa",
+   "source": "The Sacramento Bee",
+   "sourceId": "bing-en",
+   "category": "Beleid",
+   "summary": "The measures go into effect as state legislators are waiting to act on an array of recently-introduced bills.",
+   "publishedAt": "2026-12-29T04:30:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.djaX3QTbs_WuyBtLAqrh6A&pid=News",
+   "score": 20.06
+  },
+  {
+   "id": "93f2632c36eb",
+   "title": "Every \"rogue AI\" incident was prompted to go rogue",
+   "url": "https://emeraldbook.org/news/dec-2526-2",
+   "source": "Hacker News",
+   "sourceId": "hackernews",
+   "category": "Overig",
+   "summary": "",
+   "publishedAt": "2026-12-29T04:13:21Z",
+   "language": "en",
+   "image": null,
+   "score": 22.03,
+   "points": 463,
+   "comments": 234
+  },
   {
    "id": "fd40d0ae4fa3",
    "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
@@ -166,7 +824,59 @@
    "publishedAt": "2026-12-29T03:48:13Z",
    "language": "en",
    "image": null,
-   "score": 24.97
+   "score": 21.67
+  },
+  {
+   "id": "7ef71b64e10f",
+   "title": "Anthropic’s A.I. Found 270 Potential Biological ‘Discoveries.’ Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
+   "url": "https://smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114",
+   "source": "Smithsonian Magazine",
+   "sourceId": "bing-en",
+   "category": "Onderzoek",
+   "summary": "The newly released Claude Conjectures catalog contains ideas about everything from sharks' sense of smell to unusual antibodies in hippos. But some researchers are wary of letting Anthropic steer scie",
+   "publishedAt": "2026-12-29T03:38:00Z",
+   "language": "en",
+   "image": null,
+   "score": 17.95
+  },
+  {
+   "id": "f4391953c965",
+   "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+   "url": "https://msn.com/en-us/technology/artificial-intelligence/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/ar-AA2kwZXE",
+   "source": "Reuters",
+   "sourceId": "bing-en",
+   "category": "Onderzoek",
+   "summary": "By Jeff Horwitz and Deepa Seetharaman Dec 28 (Reuters) - For years AI researchers have warned the public about the risks of reckless AI development, increasingly in apocalyptic terms. But they have, ...",
+   "publishedAt": "2026-12-29T03:23:51Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.r6OAMMOwrPd9QqrVluwWtQ&pid=News",
+   "score": 19.42
+  },
+  {
+   "id": "5312efc5cce9",
+   "title": "3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027",
+   "url": "https://msn.com/en-us/news/other/3-dirt-cheap-artificial-intelligence-ai-chip-stocks-to-load-up-on-before-2027/ar-AA2kxuJd",
+   "source": "The Motley Fool",
+   "sourceId": "bing-en",
+   "category": "Samenleving",
+   "summary": "These three chip companies are seeing tremendous growth.",
+   "publishedAt": "2026-12-29T03:10:02Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.flV4XlTbFpMC01zs0yn_vQ&pid=News",
+   "score": 17.49
+  },
+  {
+   "id": "c0111ede762c",
+   "title": "Michael Burry Warned Oracle ‘Could Fail’ if OpenAI Did. Sam Altman’s OpenAI Reportedly Just Missed Its Own Targets. Here’s What It Means for a Retiree With 1,000 Shares",
+   "url": "https://247wallst.com/investing/2026/12/29/michael-burry-warned-oracle-could-fail-if-openai-did-sam-altmans-openai-reportedly-just-missed-its-own-targets-heres-what-it-means-for-a-retiree-with-1000-shares",
+   "source": "24/7 Wall St.",
+   "sourceId": "bing-en",
+   "category": "Bedrijven",
+   "summary": "Michael Burry said Oracle \"could fail\" if OpenAI went under. A week later the Financial Times reported OpenAI missed its own targets. Here is the arithmetic for a retiree holding 1,000 shares.",
+   "publishedAt": "2026-12-29T02:43:00Z",
+   "language": "en",
+   "image": "https://www.bing.com/th?id=ONUT.2DDBVmrb1l5mOaa_O4nsqQ&pid=News",
+   "score": 17.84
   },
   {
    "id": "c9f18b4d6afc",
@@ -179,7 +889,20 @@
    "publishedAt": "2026-12-28T22:30:28Z",
    "language": "en",
    "image": null,
-   "score": 24.31
+   "score": 19.81
+  },
+  {
+   "id": "c7071a566c49",
+   "title": "Artificial Intelligence Stocks Under $10",
+   "url": "https://benzinga.com/money/artificial-intelligence-stocks-under-10",
+   "source": "Benzinga.com",
+   "sourceId": "bing-en",
+   "category": "Samenleving",
+   "summary": "Artificial intelligence (AI) stocks under $10 are publicly traded companies developing or applying AI technologies, with stock prices below $10 per share. These lower-priced AI stocks can present ...",
+   "publishedAt": "2026-12-28T22:20:00Z",
+   "language": "en",
+   "image": null,
+   "score": 14.79
   },
   {
    "id": "b3b96eb293e5",
@@ -192,7 +915,7 @@
    "publishedAt": "2026-12-28T21:47:17Z",
    "language": "en",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-token-factory-01-meaning-150x150.png",
-   "score": 21.42
+   "score": 18.12
   },
   {
    "id": "0b23b08d87a7",
@@ -205,7 +928,7 @@
    "publishedAt": "2026-12-28T21:27:00Z",
    "language": "en",
    "image": null,
-   "score": 23.88
+   "score": 19.38
   },
   {
    "id": "0ee1ce9f9388",
@@ -218,9 +941,9 @@
    "publishedAt": "2026-12-28T20:39:57Z",
    "language": "en",
    "image": null,
-   "score": 27.18,
-   "points": 452,
-   "comments": 93
+   "score": 23.88,
+   "points": 529,
+   "comments": 116
   },
   {
    "id": "85c63f7564c7",
@@ -233,46 +956,7 @@
    "publishedAt": "2026-12-28T20:33:01Z",
    "language": "en",
    "image": null,
-   "score": 25.97
-  },
-  {
-   "id": "ccc08c3fd29e",
-   "title": "A top DeepMind safety officer explains how the lab uses AI to scrutinize agents",
-   "url": "https://businessinsider.com/how-google-deepmind-uses-ai-scrutinize-agents-safety-trust-monitor-2026-12",
-   "source": "Insider",
-   "sourceId": "bing-en",
-   "category": "Producten",
-   "summary": "Google DeepMind and other leading AI labs are under pressure to convince lawmakers and the public that their AI agents can be trusted.",
-   "publishedAt": "2026-12-28T19:49:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.284_0W9S5R2_EebE_m4AWA&pid=News",
-   "score": 19.98
-  },
-  {
-   "id": "3c747e0d2b05",
-   "title": "Is Claude Spying On You? Anthropic Engineer Admits Secret Device-Tracking Test",
-   "url": "https://timesnownews.com/technology-science/is-claude-spying-on-you-anthropic-engineer-admits-secret-device-tracking-test-article-156735778",
-   "source": "Times Now",
-   "sourceId": "bing-en",
-   "category": "Producten",
-   "summary": "Anthropic has removed a hidden module from Claude Desktop after spyware allegations. The tool reportedly collected 136 fields of device information. An Anthropic engineer has now explained why the ...",
-   "publishedAt": "2026-12-28T19:42:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.fuMIjqe2UF_4wZPmFzg7tQ&pid=News",
-   "score": 19.96
-  },
-  {
-   "id": "8f4628757fe6",
-   "title": "Anthropic removes hidden Claude desktop module after privacy backlash over device checks",
-   "url": "https://msn.com/en-us/news/other/anthropic-removes-hidden-claude-desktop-module-after-privacy-backlash-over-device-checks/ar-AA2kvVCk",
-   "source": "Interesting Engineering",
-   "sourceId": "bing-en",
-   "category": "Beleid",
-   "summary": "Anthropic has disabled a device-inspection test in its Claude Desktop software after a privacy ...",
-   "publishedAt": "2026-12-28T19:29:51Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.fg2BsEoCOGlJ_EOs4jvP-g&pid=News",
-   "score": 19.94
+   "score": 21.47
   },
   {
    "id": "dd0a9142e869",
@@ -285,20 +969,7 @@
    "publishedAt": "2026-12-28T18:41:12Z",
    "language": "en",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding.png",
-   "score": 23.83
-  },
-  {
-   "id": "8304370803d1",
-   "title": "Claude Code and Claude Cowork files may be missing: Anthropic widens warning window to 50 minutes",
-   "url": "https://msn.com/en-us/news/other/claude-code-and-claude-cowork-files-may-be-missing-anthropic-widens-warning-window-to-50-minutes/ar-AA2kvDTD",
-   "source": "Tech Times",
-   "sourceId": "bing-en",
-   "category": "Producten",
-   "summary": "Claude Code files missing or damaged: Anthropic says Claude Cowork and Claude Code cloud sessions active 5:40 to 6:30 a.m. ET on Dec. 27 may hold damaged files after an upstream cloud provider problem ...",
-   "publishedAt": "2026-12-28T18:36:27Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.vSkD8dLGtH_LVgVz-DATxQ&pid=News",
-   "score": 19.82
+   "score": 18.73
   },
   {
    "id": "94605790cd07",
@@ -311,9 +982,9 @@
    "publishedAt": "2026-12-28T18:06:20Z",
    "language": "en",
    "image": null,
-   "score": 26.13,
-   "points": 151,
-   "comments": 24
+   "score": 23.22,
+   "points": 168,
+   "comments": 27
   },
   {
    "id": "0a3695af9cc2",
@@ -326,33 +997,20 @@
    "publishedAt": "2026-12-28T16:51:35Z",
    "language": "en",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-mcp-01-meaning-150x150.png",
-   "score": 20.51
+   "score": 17.21
   },
   {
-   "id": "4cb60cd357df",
-   "title": "Anthropic removes Claude Desktop scanner, leaving data questions open",
-   "url": "https://cryptopolitan.com/anthropic-removes-claude-desktop-scanner-leaving-data-questions-open",
-   "source": "Cryptopolitan",
-   "sourceId": "bing-en",
-   "category": "Producten",
-   "summary": "Anthropic, the maker of Claude, has pulled out Umber Finch, a device-check module in the Claude Desktop version 20.3155.2. The module was designed to scan for ...",
+   "id": "34b7cbaed737",
+   "title": "HCC!ai: voortaan (bijna) dagelijks nieuws uit de wereld van kunstmatige intelligentie",
+   "url": "https://hcc.nl/verenigingsnieuws/hcc-ai-dagelijks-nieuws-uit-de-wereld-van-kunstmatige-intelligentie",
+   "source": "HCC",
+   "sourceId": "bing-nl",
+   "category": "Onderzoek",
+   "summary": "HCC!ai besteedt aandacht aan nieuwe AI-programma's, praktische toepassingen, handige tips, technologische doorbraken en interessante experimenten. Uiteraard komen ook onderwerpen als privacy, digitale ...",
    "publishedAt": "2026-12-28T15:59:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.IavDlTzZ1ffNz4ENCvFWDQ&pid=News",
-   "score": 19.5
-  },
-  {
-   "id": "df576bd0aaac",
-   "title": "Claude Android and iOS apps were collecting data too, Anthropic admits",
-   "url": "https://neowin.net/news/claude-android-and-ios-apps-were-collecting-data-too-anthropic-admits",
-   "source": "Neowin",
-   "sourceId": "bing-en",
-   "category": "Producten",
-   "summary": "Claude on Android and iPhone was also part of Anthropic's anti-fraud testing. Collection has now stopped, and upcoming app updates will remove the code for good.",
-   "publishedAt": "2026-12-28T15:59:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.U4Yu2rd6CdeQBwmUZpXfnQ&pid=News",
-   "score": 19.5
+   "language": "nl",
+   "image": null,
+   "score": 16.7
   },
   {
    "id": "4c2bf6d81e16",
@@ -365,7 +1023,7 @@
    "publishedAt": "2026-12-28T15:38:17Z",
    "language": "en",
    "image": null,
-   "score": 24.15
+   "score": 19.05
   },
   {
    "id": "0a087c821152",
@@ -378,7 +1036,7 @@
    "publishedAt": "2026-12-28T15:14:57Z",
    "language": "en",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_steering_control_agents.jpg",
-   "score": 21.3
+   "score": 16.2
   },
   {
    "id": "f6634ed47098",
@@ -391,33 +1049,7 @@
    "publishedAt": "2026-12-28T15:13:10Z",
    "language": "en",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "score": 22.9
-  },
-  {
-   "id": "88a69462fd1a",
-   "title": "Every Time Anthropic Introduces a More Capable Model, Claude Gets Less Useful",
-   "url": "https://inc.com/jason-aten/every-time-anthropic-introduces-a-more-capable-model-claude-gets-less-useful/91460545",
-   "source": "Inc.com",
-   "sourceId": "bing-en",
-   "category": "Producten",
-   "summary": "To be fair, Anthropic is upfront about the fact that, as its models get more powerful, it has to put more restrictions on what they’re allowed to do. “At present, the safeguards are conservative, and ...",
-   "publishedAt": "2026-12-28T13:05:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.hQOlVsPtytd4fO4aEHd8pQ&pid=News",
-   "score": 21.13
-  },
-  {
-   "id": "80e14b82224e",
-   "title": "Anthropic pulls anti-fraud code from Claude Desktop, begins deleting collected data",
-   "url": "https://cryptobriefing.com/anthropic-removes-claude-desktop-anti-fraud-code",
-   "source": "Crypto Briefing",
-   "sourceId": "bing-en",
-   "category": "Producten",
-   "summary": "Anthropic removed the Umber Finch anti-fraud module from Claude Desktop and began deleting device data after developers raised spyware concerns.",
-   "publishedAt": "2026-12-28T13:02:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.ctyE7WuDJKY2WQxEv8OJWg&pid=News",
-   "score": 19.13
+   "score": 18.4
   },
   {
    "id": "c31255950974",
@@ -430,7 +1062,7 @@
    "publishedAt": "2026-12-28T13:00:38Z",
    "language": "en",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
-   "score": 22.63
+   "score": 19.63
   },
   {
    "id": "e6b5d5e5b0b6",
@@ -443,7 +1075,7 @@
    "publishedAt": "2026-12-28T13:00:00Z",
    "language": "en",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "score": 22.32
+   "score": 17.82
   },
   {
    "id": "53be0c1a81e4",
@@ -456,20 +1088,7 @@
    "publishedAt": "2026-12-28T13:00:00Z",
    "language": "en",
    "image": "https://www.bing.com/th?id=ONUT.IQiWbGct-29V4DO9igWkPw&pid=News",
-   "score": 19.12
-  },
-  {
-   "id": "f6b6414f4ab8",
-   "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-   "url": "https://msn.com/en-ca/news/other/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/ar-AA2kuQf2",
-   "source": "Reuters",
-   "sourceId": "bing-en",
-   "category": "Onderzoek",
-   "summary": "By Jeff Horwitz and Deepa Seetharaman Dec 28 (Reuters) - For years AI researchers have warned the public about the risks of reckless AI development, increasingly in apocalyptic terms. But they have, ...",
-   "publishedAt": "2026-12-28T12:49:24Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.GrT4VvgUKyBAO1gXt0soWg&pid=News",
-   "score": 20.6
+   "score": 16.12
   },
   {
    "id": "fc4b1a397af4",
@@ -482,9 +1101,9 @@
    "publishedAt": "2026-12-28T12:39:41Z",
    "language": "en",
    "image": null,
-   "score": 23.08,
-   "points": 385,
-   "comments": 176
+   "score": 20.08,
+   "points": 398,
+   "comments": 181
   },
   {
    "id": "b5ded3646b57",
@@ -497,9 +1116,9 @@
    "publishedAt": "2026-12-28T12:36:17Z",
    "language": "en",
    "image": null,
-   "score": 28.27,
-   "points": 1893,
-   "comments": 552
+   "score": 25.27,
+   "points": 2047,
+   "comments": 593
   },
   {
    "id": "24fdd34f544a",
@@ -512,7 +1131,7 @@
    "publishedAt": "2026-12-28T12:30:00Z",
    "language": "en",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "score": 21.96
+   "score": 17.46
   },
   {
    "id": "ef23ce7c6b88",
@@ -525,33 +1144,7 @@
    "publishedAt": "2026-12-28T12:00:00Z",
    "language": "en",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "score": 21.6
-  },
-  {
-   "id": "73558217ed27",
-   "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
-   "source": "The Decoder",
-   "sourceId": "thedecoder",
-   "category": "Producten",
-   "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents.",
-   "publishedAt": "2026-12-28T11:45:23Z",
-   "language": "en",
-   "image": null,
-   "score": 22.07
-  },
-  {
-   "id": "a2afe7469b2a",
-   "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-   "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say",
-   "source": "The Decoder",
-   "sourceId": "thedecoder",
-   "category": "Onderzoek",
-   "summary": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy.",
-   "publishedAt": "2026-12-28T11:11:06Z",
-   "language": "en",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence.png",
-   "score": 22.7
+   "score": 17.1
   },
   {
    "id": "26d415c5631c",
@@ -564,20 +1157,7 @@
    "publishedAt": "2026-12-28T11:00:00Z",
    "language": "en",
    "image": "https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/master/pass/Spicy%20math%20final.jpg",
-   "score": 21.87
-  },
-  {
-   "id": "a7ba8a4f4ac4",
-   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-   "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
-   "source": "Decrypt",
-   "sourceId": "bing-en",
-   "category": "Onderzoek",
-   "summary": "Claude Desktop could count keystrokes and check whether your antivirus was running. Anthropic says it switched off the “experiment.\" ...",
-   "publishedAt": "2026-12-28T10:55:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.eFViS34J4bA0FRL85s5cww&pid=News",
-   "score": 18.86
+   "score": 18.27
   },
   {
    "id": "c76a6386a2c8",
@@ -590,20 +1170,7 @@
    "publishedAt": "2026-12-28T10:30:00Z",
    "language": "en",
    "image": "https://www.bing.com/th?id=ONUT.fQq7L9Up5er0VGBGjoN5Cw&pid=News",
-   "score": 18.41
-  },
-  {
-   "id": "496b5ec87a3c",
-   "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-   "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science",
-   "source": "The Decoder",
-   "sourceId": "thedecoder",
-   "category": "Onderzoek",
-   "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in…",
-   "publishedAt": "2026-12-28T10:24:36Z",
-   "language": "en",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_resaerch_impact.jpg",
-   "score": 19.8
+   "score": 15.11
   },
   {
    "id": "b201f147c61e",
@@ -616,7 +1183,7 @@
    "publishedAt": "2026-12-28T10:00:00Z",
    "language": "en",
    "image": "https://media.wired.com/photos/6b2983a50d537a7a1bfab817/master/pass/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg",
-   "score": 21.45
+   "score": 17.85
   },
   {
    "id": "45e43d86287e",
@@ -629,33 +1196,7 @@
    "publishedAt": "2026-12-28T09:55:58Z",
    "language": "en",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-decision-model-01-meaning-150x150.png",
-   "score": 19.34
-  },
-  {
-   "id": "f61027da6100",
-   "title": "OpenAI Claims the Full Birch and Swinnerton-Dyer Formula, and Mathematicians Must Now Test It",
-   "url": "https://msn.com/en-us/news/other/openai-claims-the-full-birch-and-swinnerton-dyer-formula-and-mathematicians-must-now-test-it/ar-AA2kuAfo",
-   "source": "Latin Times",
-   "sourceId": "bing-en",
-   "category": "Onderzoek",
-   "summary": "OpenAI says eight new papers establish the full Birch and Swinnerton-Dyer formula, but mathematicians have not independently validated the work and no prize has been awarded.",
-   "publishedAt": "2026-12-28T09:46:56Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ORMS.ef197aa7f5f6f60bbc17357357617c94&pid=News",
-   "score": 18.72
-  },
-  {
-   "id": "b1ee354cd801",
-   "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
-   "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack",
-   "source": "The Decoder",
-   "sourceId": "thedecoder",
-   "category": "Beleid",
-   "summary": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry.",
-   "publishedAt": "2026-12-28T09:00:37Z",
-   "language": "en",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/09/konkurrenz_usa_china.png",
-   "score": 19.33
+   "score": 16.04
   },
   {
    "id": "62dc2226f4f7",
@@ -668,111 +1209,7 @@
    "publishedAt": "2026-12-28T09:00:00Z",
    "language": "en",
    "image": "https://www.bing.com/th?id=ONUT.mitEvmFVvYs_89gT0nfGOQ&pid=News",
-   "score": 18.52
-  },
-  {
-   "id": "ede836982c74",
-   "title": "Anthropic's push to catch Claude resellers sparks a privacy backlash",
-   "url": "https://businessinsider.com/anthropic-claude-desktop-app-test-privacy-backlash-2026-12",
-   "source": "Insider",
-   "sourceId": "bing-en",
-   "category": "Producten",
-   "summary": "Anthropic is facing backlash for quietly testing a tool in its desktop app for Claude that some critics have likened to spyware.",
-   "publishedAt": "2026-12-28T08:55:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.-QhVbtamNmTjk_iBPLmhJw&pid=News",
-   "score": 18.61
-  },
-  {
-   "id": "68f82efc0c56",
-   "title": "Amazon sends unexpected message to Meta and OpenAI",
-   "url": "https://msn.com/en-us/technology/artificial-intelligence/amazon-sends-unexpected-message-to-meta-and-openai/ar-AA2kuXod",
-   "source": "TheStreet",
-   "sourceId": "bing-en",
-   "category": "Bedrijven",
-   "summary": "Amazon is in talks with Meta and OpenAI to let their AI shopping assistants link to its store after blocking outside bots, following a first deal with Instinct.",
-   "publishedAt": "2026-12-28T08:17:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.VpwuN0mPRX99ySx7QL9BfA&pid=News",
-   "score": 18.53
-  },
-  {
-   "id": "d2187972e1ee",
-   "title": "Who's Going to Pay OpenAI's Bills?",
-   "url": "https://msn.com/en-us/money/general/who-s-going-to-pay-openai-s-bills/ar-AA2ku5IC",
-   "source": "The Motley Fool",
-   "sourceId": "bing-en",
-   "category": "Beleid",
-   "summary": "OpenAI is reportedly missing its own sales targets while committing to roughly $600 billion in computing costs. Here's why that matters to anyone who owns Oracle or other AI suppliers.",
-   "publishedAt": "2026-12-28T08:15:02Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.KsAaKQWoFqy3ot02d1uGAQ&pid=News",
-   "score": 18.53
-  },
-  {
-   "id": "125dd9e297ff",
-   "title": "Overheden moeten snel AI-expertise opbouwen om niet afhankelijk te hoeven zijn van techbedrijven",
-   "url": "https://volkskrant.nl/columns-opinie/overheden-moeten-snel-ai-expertise-opbouwen-om-niet-afhankelijk-te-hoeven-zijn-van-techbedrijven~b4a6426a",
-   "source": "De Volkskrant",
-   "sourceId": "bing-nl",
-   "category": "Samenleving",
-   "summary": "Wordt 2027 het jaar van de AI-catastrofe, zoals de Finse president onlangs voorspelde? Overheden moeten zich in ieder geval serieus gaan wapenen: nu vertrouwen ze geheel op de AI-bedrijven zelf.",
-   "publishedAt": "2026-12-28T07:11:00Z",
-   "language": "nl",
-   "image": "https://www.bing.com/th?id=ONUT.zYgxiC-bDIMU3a8Dg1j8GQ&pid=News",
-   "score": 15.9
-  },
-  {
-   "id": "b16f5fbac15f",
-   "title": "Nebius and CoreWeave Fall 4% as OpenAI Reportedly Misses Its Internal Fourth-Quarter Target and Burns Billions in Cash",
-   "url": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash",
-   "source": "24/7 Wall St.",
-   "sourceId": "bing-en",
-   "category": "Overig",
-   "summary": "OpenAI’s growth story just hit a speed bump, and the AI cloud companies that rent it computing power are feeling it first. Nebius Group (NASDAQ:NBIS | NBIS Price Prediction) stock is at $91.58, down 4 ...",
-   "publishedAt": "2026-12-28T06:12:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.bGNSFd4AmxkMD6Gg--KBKg&pid=News",
-   "score": 18.27
-  },
-  {
-   "id": "9cfcaad07177",
-   "title": "AIMN: AimwellBio Targets Emerging Opportunities in Artificial Intelligence and Healthcare as Company Positions for Strategic Growth in 2027",
-   "url": "https://finance.yahoo.com/technology/ai/articles/aimn-aimwellbio-targets-emerging-opportunities-130000535.html",
-   "source": "Yahoo Finance",
-   "sourceId": "bing-en",
-   "category": "Samenleving",
-   "summary": "Company outlines commercialization priorities, intellectual property development and enterprise expansion opportunities within the rapidly evolving AI healthcare ecosystem.MIAMI, FL / ACCESS Newswire ...",
-   "publishedAt": "2026-12-28T05:00:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News",
-   "score": 17.12
-  },
-  {
-   "id": "b99181fce69e",
-   "title": "After OpenAI and Anthropic, Google Locks Gemini Out of Code-Breaking",
-   "url": "https://247wallst.com/investing/2026/12/28/after-openai-and-anthropic-google-locks-gemini-out-of-code-breaking",
-   "source": "24/7 Wall St.",
-   "sourceId": "bing-en",
-   "category": "Producten",
-   "summary": "Google just joined OpenAI and Anthropic in fencing off Gemini from cracking encryption, but cryptographers say filters can't tell attacker from defender. The written policy may be the real test, and ...",
-   "publishedAt": "2026-12-28T04:13:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.mR2vJpVxmPPxLyyUB4BgPA&pid=News",
-   "score": 18.03
-  },
-  {
-   "id": "54a0acfc1794",
-   "title": "Google just pulled off a surprising AI comeback. Here’s how.",
-   "url": "https://msn.com/en-us/news/other/google-just-pulled-off-a-surprising-ai-comeback-heres-how/ar-AA2ktdAD?ocid=BingNewsVerp",
-   "source": "MarketWatch",
-   "sourceId": "bing-en",
-   "category": "Producten",
-   "summary": "After missed deadlines and a selloff in Alphabet shares, Google’s Gemini models are back in the AI race — for now",
-   "publishedAt": "2026-12-28T04:00:00Z",
-   "language": "en",
-   "image": null,
-   "score": 15.5
+   "score": 14.32
   },
   {
    "id": "aaff9408e904",
@@ -785,7 +1222,7 @@
    "publishedAt": "2026-12-28T03:54:00Z",
    "language": "nl",
    "image": "https://www.bing.com/th?id=ONUT.LsnO6OxAbEbmCIS8aIklCA&pid=News",
-   "score": 18.49
+   "score": 14.89
   },
   {
    "id": "522784e822cb",
@@ -798,9 +1235,9 @@
    "publishedAt": "2026-12-28T02:37:09Z",
    "language": "en",
    "image": null,
-   "score": 24.33,
-   "points": 335,
-   "comments": 107
+   "score": 21.33,
+   "points": 345,
+   "comments": 118
   },
   {
    "id": "5837efec41d7",
@@ -813,9 +1250,9 @@
    "publishedAt": "2026-12-28T02:32:15Z",
    "language": "en",
    "image": null,
-   "score": 27.32,
-   "points": 2964,
-   "comments": 778
+   "score": 24.32,
+   "points": 3073,
+   "comments": 810
   },
   {
    "id": "3ad82c17e831",
@@ -828,24 +1265,9 @@
    "publishedAt": "2026-12-28T00:19:36Z",
    "language": "en",
    "image": null,
-   "score": 21.54,
-   "points": 182,
-   "comments": 151
-  },
-  {
-   "id": "502c2948c8af",
-   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-   "url": "https://zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-   "source": "Hacker News",
-   "sourceId": "hackernews",
-   "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-28T00:07:54Z",
-   "language": "en",
-   "image": null,
-   "score": 23.9,
-   "points": 155,
-   "comments": 4
+   "score": 18.54,
+   "points": 186,
+   "comments": 161
   },
   {
    "id": "594b78570a58",
@@ -858,9 +1280,9 @@
    "publishedAt": "2026-12-27T23:05:55Z",
    "language": "en",
    "image": null,
-   "score": 25.39,
-   "points": 599,
-   "comments": 426
+   "score": 21.79,
+   "points": 631,
+   "comments": 446
   },
   {
    "id": "d8e8d9067c21",
@@ -873,7 +1295,7 @@
    "publishedAt": "2026-12-27T22:15:00Z",
    "language": "en",
    "image": null,
-   "score": 20.38
+   "score": 15.88
   },
   {
    "id": "b258aad54874",
@@ -886,20 +1308,7 @@
    "publishedAt": "2026-12-27T21:30:22Z",
    "language": "en",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/voice-ai-technologies-2026-01-full-duplex-voice-models-150x150.png",
-   "score": 17.49
-  },
-  {
-   "id": "c4785c088757",
-   "title": "Prime Video’s 24-Part Dystopian Sci-Fi Thriller Delivers A Masterclass In Artificial Intelligence",
-   "url": "https://msn.com/en-us/entertainment/tv/prime-video-s-24-part-dystopian-sci-fi-thriller-delivers-a-masterclass-in-artificial-intelligence/ar-AA2kuCB1",
-   "source": "ScreenRant",
-   "sourceId": "bing-en",
-   "category": "Samenleving",
-   "summary": "Prime Video's 24-part dystopian thriller Humans stars Gemma Chan and examines artificial intelligence through a compelling story of synthetic life.",
-   "publishedAt": "2026-12-27T20:52:18Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.STzjZ5fEsD4MGo97s-2NEA&pid=News",
-   "score": 14.61
+   "score": 14.19
   },
   {
    "id": "ee7dbe586347",
@@ -912,7 +1321,7 @@
    "publishedAt": "2026-12-27T19:32:22Z",
    "language": "en",
    "image": null,
-   "score": 22.24
+   "score": 17.74
   },
   {
    "id": "308ef73869ab",
@@ -925,8 +1334,8 @@
    "publishedAt": "2026-12-27T19:28:49Z",
    "language": "en",
    "image": null,
-   "score": 20.93,
-   "points": 236,
+   "score": 17.93,
+   "points": 238,
    "comments": 166
   },
   {
@@ -940,7 +1349,7 @@
    "publishedAt": "2026-12-27T17:00:00Z",
    "language": "en",
    "image": null,
-   "score": 19.12
+   "score": 14.62
   },
   {
    "id": "394dd2f19dec",
@@ -953,33 +1362,7 @@
    "publishedAt": "2026-12-27T16:00:00Z",
    "language": "en",
    "image": null,
-   "score": 18.0
-  },
-  {
-   "id": "0f101249020f",
-   "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-   "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont",
-   "source": "The Decoder",
-   "sourceId": "thedecoder",
-   "category": "Samenleving",
-   "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity.",
-   "publishedAt": "2026-12-27T15:09:44Z",
-   "language": "en",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_networks_humor.png",
-   "score": 18.99
-  },
-  {
-   "id": "04d20d947ae9",
-   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
-   "source": "The Decoder",
-   "sourceId": "thedecoder",
-   "category": "Onderzoek",
-   "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data.",
-   "publishedAt": "2026-12-27T14:19:17Z",
-   "language": "en",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg",
-   "score": 16.09
+   "score": 15.0
   },
   {
    "id": "8cf1bfe68216",
@@ -992,7 +1375,7 @@
    "publishedAt": "2026-12-27T14:01:00Z",
    "language": "nl",
    "image": "https://www.bing.com/th?id=ONUT.pG6RlWmQzIcVueMor-wMWQ&pid=News",
-   "score": 14.35
+   "score": 12.25
   },
   {
    "id": "2439b5d51133",
@@ -1005,9 +1388,9 @@
    "publishedAt": "2026-12-27T13:29:24Z",
    "language": "en",
    "image": null,
-   "score": 20.49,
-   "points": 434,
-   "comments": 341
+   "score": 17.19,
+   "points": 437,
+   "comments": 345
   },
   {
    "id": "9043b650b17f",
@@ -1020,7 +1403,7 @@
    "publishedAt": "2026-12-27T11:00:00Z",
    "language": "en",
    "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
-   "score": 18.27
+   "score": 14.67
   },
   {
    "id": "82afe1310ced",
@@ -1033,7 +1416,7 @@
    "publishedAt": "2026-12-27T10:47:20Z",
    "language": "en",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/b4hmgsu-sdm.jpg",
-   "score": 15.85
+   "score": 12.55
   },
   {
    "id": "19df4dd35ca0",
@@ -1046,7 +1429,7 @@
    "publishedAt": "2026-12-27T10:30:00Z",
    "language": "en",
    "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
-   "score": 17.91
+   "score": 14.31
   },
   {
    "id": "d7bbb5154d79",
@@ -1059,9 +1442,9 @@
    "publishedAt": "2026-12-27T09:16:39Z",
    "language": "en",
    "image": null,
-   "score": 20.86,
-   "points": 568,
-   "comments": 276
+   "score": 17.26,
+   "points": 578,
+   "comments": 280
   },
   {
    "id": "b8b2d778a34e",
@@ -1074,20 +1457,7 @@
    "publishedAt": "2026-12-27T06:28:19Z",
    "language": "en",
    "image": null,
-   "score": 15.01
-  },
-  {
-   "id": "9fad92f17090",
-   "title": "1 artificial intelligence (AI) stock that could be worth more than Nvidia 5 years from now",
-   "url": "https://msn.com/en-us/news/other/1-artificial-intelligence-ai-stock-that-could-be-worth-more-than-nvidia-5-years-from-now/ar-AA2kpKlY",
-   "source": "The Motley Fool",
-   "sourceId": "bing-en",
-   "category": "Samenleving",
-   "summary": "Space Exploration Technologies' rockets get the attention, but its AI computing business is where the growth is.",
-   "publishedAt": "2026-12-27T06:02:01Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.1oIXk49t7eGP-6GQOaPzsA&pid=News",
-   "score": 15.75
+   "score": 11.71
   },
   {
    "id": "8ff0e2cc2de2",
@@ -1100,37 +1470,7 @@
    "publishedAt": "2026-12-27T05:43:54Z",
    "language": "en",
    "image": null,
-   "score": 14.62
-  },
-  {
-   "id": "f89281e19a49",
-   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-   "url": "https://intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-   "source": "Hacker News",
-   "sourceId": "hackernews",
-   "category": "Producten",
-   "summary": "",
-   "publishedAt": "2026-12-27T04:46:00Z",
-   "language": "en",
-   "image": null,
-   "score": 18.95,
-   "points": 149,
-   "comments": 81
-  },
-  {
-   "id": "6b145269f384",
-   "title": "US bill would require identity checks to download certain AI models",
-   "url": "https://biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-   "source": "Hacker News",
-   "sourceId": "hackernews",
-   "category": "Beleid",
-   "summary": "",
-   "publishedAt": "2026-12-26T23:38:35Z",
-   "language": "en",
-   "image": null,
-   "score": 18.23,
-   "points": 137,
-   "comments": 76
+   "score": 11.32
   },
   {
    "id": "91b43cc492d4",
@@ -1143,7 +1483,7 @@
    "publishedAt": "2026-12-26T21:30:32Z",
    "language": "en",
    "image": null,
-   "score": 16.39
+   "score": 12.19
   },
   {
    "id": "fc0b80cb7d7c",
@@ -1156,7 +1496,7 @@
    "publishedAt": "2026-12-26T18:25:12Z",
    "language": "en",
    "image": null,
-   "score": 15.7
+   "score": 11.8
   },
   {
    "id": "a9af9ae6594c",
@@ -1169,8 +1509,8 @@
    "publishedAt": "2026-12-26T16:19:19Z",
    "language": "en",
    "image": null,
-   "score": 19.94,
-   "points": 1201,
+   "score": 16.94,
+   "points": 1206,
    "comments": 476
   },
   {
@@ -1184,7 +1524,7 @@
    "publishedAt": "2026-12-26T15:20:23Z",
    "language": "en",
    "image": null,
-   "score": 19.92,
+   "score": 16.92,
    "points": 278,
    "comments": 143
   },
@@ -1199,7 +1539,7 @@
    "publishedAt": "2026-12-26T10:30:00Z",
    "language": "en",
    "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
-   "score": 17.11
+   "score": 13.51
   },
   {
    "id": "3fd423ca29c1",
@@ -1212,347 +1552,7 @@
    "publishedAt": "2026-12-26T10:00:00Z",
    "language": "en",
    "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
-   "score": 14.25
-  },
-  {
-   "id": "b58ae6760322",
-   "title": "Shape-Morphing Mechanisms with Freeform Plates",
-   "url": "https://arxiv.org/abs/2612.42515v1",
-   "source": "arXiv cs.AI",
-   "sourceId": "arxiv",
-   "category": "Producten",
-   "summary": "Shape-morphing mechanisms composed of rigid links and revolute joints can approximate shape changes through relative motion of the links. Existing shape-morphing mechanisms generally model each link as a line segment, an arc, or a polygon.",
-   "publishedAt": "2026-12-26T03:48:57Z",
-   "language": "en",
-   "image": null,
-   "score": 14.98
-  },
-  {
-   "id": "169237e5d7f3",
-   "title": "RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation",
-   "url": "https://arxiv.org/abs/2612.42508v1",
-   "source": "arXiv cs.AI",
-   "sourceId": "arxiv",
-   "category": "Producten",
-   "summary": "Artisan-type manufacturing is flexible but depends on skilled operators, which limits its throughput and repeatability. Automating it with a robot raises two challenges: solving a complex inverse problem to plan where to apply the tool, and adapting to…",
-   "publishedAt": "2026-12-26T03:28:41Z",
-   "language": "en",
-   "image": null,
-   "score": 14.63
-  },
-  {
-   "id": "fbd14b3c32c5",
-   "title": "Limits of peer review: Persistent misalignment with later scientific attention and methodological gaps",
-   "url": "https://arxiv.org/abs/2612.42500v1",
-   "source": "arXiv cs.AI",
-   "sourceId": "arxiv",
-   "category": "Onderzoek",
-   "summary": "Peer review relies on a few experts judging a manuscript within weeks, yet how closely those early judgments align with later scientific attention and methodological scrutiny remains unclear.",
-   "publishedAt": "2026-12-26T03:16:03Z",
-   "language": "en",
-   "image": null,
-   "score": 14.31
-  },
-  {
-   "id": "0f02d06a8a9b",
-   "title": "Beyond Answer Correctness: Executable Derivation Faithfulness for Urban Spatial Reasoning",
-   "url": "https://arxiv.org/abs/2612.42497v1",
-   "source": "arXiv cs.AI",
-   "sourceId": "arxiv",
-   "category": "Bedrijven",
-   "summary": "Urban spatial reasoning typically relies on external tools to acquire spatial evidence and on multi-step derivations to reach final decisions. However, answer correctness does not imply derivation faithfulness: models may produce correct answers despite…",
-   "publishedAt": "2026-12-26T03:09:21Z",
-   "language": "en",
-   "image": null,
-   "score": 13.99
-  },
-  {
-   "id": "2f01b159acd1",
-   "title": "Curvature-Aware Federated Edge Fine-Tuning: An Adaptive Sparse Framework with Fisher Information for Wireless Embodied Agents",
-   "url": "https://arxiv.org/abs/2612.42494v1",
-   "source": "arXiv cs.AI",
-   "sourceId": "arxiv",
-   "category": "Beleid",
-   "summary": "Deploying large foundation models in embodied federated edge networks faces a dual bottleneck: the uplink volume of parameter-efficient fine-tuning exceeds the capacity of bandwidth-constrained wireless links; conventional magnitude-based compression ignores…",
-   "publishedAt": "2026-12-26T03:00:07Z",
-   "language": "en",
-   "image": null,
-   "score": 13.67
-  },
-  {
-   "id": "dd2f209298d1",
-   "title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
-   "url": "https://arxiv.org/abs/2612.42491v1",
-   "source": "arXiv cs.AI",
-   "sourceId": "arxiv",
-   "category": "Producten",
-   "summary": "Personal LLM agents operate in dynamic multi-session workflows where user preferences and needs evolve and agents must proactively address unstated requirements.",
-   "publishedAt": "2026-12-26T02:52:30Z",
-   "language": "en",
-   "image": null,
-   "score": 13.36
-  },
-  {
-   "id": "8d4b10cd577a",
-   "title": "Vervangen door AI: hoogopgeleide techwerkers in Silicon Valley vinden geen baan",
-   "url": "https://nos.nl/artikel/2645394-vervangen-door-ai-hoogopgeleide-techwerkers-in-silicon-valley-vinden-geen-baan",
-   "source": "NOS",
-   "sourceId": "bing-nl",
-   "category": "Samenleving",
-   "summary": "AI zorgt voor nieuwe goudkoorts in techstad San Francisco. Maar de mensen die techbedrijven groot maakten, zijn steeds minder zeker van hun baan.",
-   "publishedAt": "2026-12-26T02:46:00Z",
-   "language": "nl",
-   "image": "https://www.bing.com/th?id=ONUT.Jf1WkrjgrqPdcvy259ThyQ&pid=News",
-   "score": 10.54
-  },
-  {
-   "id": "aa0474113fed",
-   "title": "How Much Review Is Left for the Teacher? Checkable Rules for Small Offline Models That Adapt Reading and Math Materials",
-   "url": "https://arxiv.org/abs/2612.42486v1",
-   "source": "arXiv cs.AI",
-   "sourceId": "arxiv",
-   "category": "Producten",
-   "summary": "Agentic AI tools could help K-12 teachers adapt reading passages and math word problems for learners with dyslexia and dyscalculia. In low-resource schools, such a tool may have to run offline on a shared laptop, so it would need a small model.",
-   "publishedAt": "2026-12-26T02:38:35Z",
-   "language": "en",
-   "image": null,
-   "score": 13.03
-  },
-  {
-   "id": "8352b7d1145e",
-   "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
-   "url": "https://arxiv.org/abs/2612.42483v1",
-   "source": "arXiv cs.AI",
-   "sourceId": "arxiv",
-   "category": "Producten",
-   "summary": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority.",
-   "publishedAt": "2026-12-26T02:31:14Z",
-   "language": "en",
-   "image": null,
-   "score": 12.71
-  },
-  {
-   "id": "2b4c8dfe9e83",
-   "title": "Lightweight Detection of AI-Generated Text Across Domains: A Comparative Study of TF-IDF and Sentence Embedding Classifiers on the HC3 Benchmark",
-   "url": "https://arxiv.org/abs/2612.42461v1",
-   "source": "arXiv cs.AI",
-   "sourceId": "arxiv",
-   "category": "Onderzoek",
-   "summary": "Most detectors of text written by large language models (LLMs) use fine-tuned transformers or score text with a large language model, which needs a graphics processing unit (GPU).",
-   "publishedAt": "2026-12-26T01:29:22Z",
-   "language": "en",
-   "image": null,
-   "score": 13.78
-  },
-  {
-   "id": "cf242eff88d4",
-   "title": "Put the Gold Labels on the Shortcut-Breaking Data: Label Allocation for Robust Distillation from LLM Teachers",
-   "url": "https://arxiv.org/abs/2612.42458v1",
-   "source": "arXiv cs.AI",
-   "sourceId": "arxiv",
-   "category": "Producten",
-   "summary": "Small classifiers are distilled from a large language model teacher's labels and made robust by adding training pairs that break a shortcut, a surface cue that often points to the right label but can mislead models that ignore meaning.",
-   "publishedAt": "2026-12-26T01:25:12Z",
-   "language": "en",
-   "image": null,
-   "score": 11.98
-  },
-  {
-   "id": "16b8e2630719",
-   "title": "Natural Image and Video Foundation Models Become Strong and Scalable 3D Medical Segmenters",
-   "url": "https://arxiv.org/abs/2612.42442v1",
-   "source": "arXiv cs.AI",
-   "sourceId": "arxiv",
-   "category": "Producten",
-   "summary": "Volumetric medical image segmentation is commonly believed to benefit from large-scale 3D medical pretraining. However, such pretraining requires substantial medical data and computational resources, while its necessity remains insufficiently studied…",
-   "publishedAt": "2026-12-26T00:13:53Z",
-   "language": "en",
-   "image": null,
-   "score": 11.53
-  },
-  {
-   "id": "da2c3ff97f48",
-   "title": "Reading Is Not Endorsing: Low-Dimensional Control of Religious Claim Endorsement in Language Models",
-   "url": "https://arxiv.org/abs/2612.42439v1",
-   "source": "arXiv cs.AI",
-   "sourceId": "arxiv",
-   "category": "Producten",
-   "summary": "Language models are increasingly used as stand-ins for people, for example to study how customers or voters would respond to a decision. A common way to give a model the views of a group is to have it read the group's texts.",
-   "publishedAt": "2026-12-26T00:00:20Z",
-   "language": "en",
-   "image": null,
-   "score": 11.5
-  },
-  {
-   "id": "c25937af2e2b",
-   "title": "Physically Constrained Operational-State Conditioned Reliability Modelling of Borehole Pumps in Decentralised Water Systems",
-   "url": "https://arxiv.org/abs/2612.42436v1",
-   "source": "arXiv cs.AI",
-   "sourceId": "arxiv",
-   "category": "Overig",
-   "summary": "Reliability assessments of small pumps in decentralised water systems still rest on a constant, memoryless failure rate, even though such pumps seldom run at a fixed head, flow or water quality.",
-   "publishedAt": "2026-12-25T23:39:18Z",
-   "language": "en",
-   "image": null,
-   "score": 11.46
-  },
-  {
-   "id": "c29ce0efef08",
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-   "source": "TechCrunch",
-   "sourceId": "techcrunch",
-   "category": "Samenleving",
-   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-   "publishedAt": "2026-12-25T23:25:29Z",
-   "language": "en",
-   "image": null,
-   "score": 13.03
-  },
-  {
-   "id": "287bff894520",
-   "title": "Spatial-RSI: Recursive Harness Evolution for Agentic Spatial Reasoning",
-   "url": "https://arxiv.org/abs/2612.42406v1",
-   "source": "arXiv cs.AI",
-   "sourceId": "arxiv",
-   "category": "Producten",
-   "summary": "Humans reason about space by abstracting a scene into a mental model, forming conjectures within it, and building on what has worked before. Existing spatial agents, by contrast, answer each question with a pre-composed workflow over a set of perception…",
-   "publishedAt": "2026-12-25T22:14:07Z",
-   "language": "en",
-   "image": null,
-   "score": 11.28
-  },
-  {
-   "id": "448f0e90cfe9",
-   "title": "Teaching Coding Agents Engineering Judgment",
-   "url": "https://arxiv.org/abs/2612.42393v1",
-   "source": "arXiv cs.AI",
-   "sourceId": "arxiv",
-   "category": "Producten",
-   "summary": "Coding agents are trained and graded mostly on whether their code passes tests. Much of what separates a senior engineer from a capable one happens around the code: questioning a requirement nobody confirmed, covering the case a request implies and reporting…",
-   "publishedAt": "2026-12-25T21:28:22Z",
-   "language": "en",
-   "image": null,
-   "score": 11.18
-  },
-  {
-   "id": "ed76c0b96ecd",
-   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-   "source": "Hacker News",
-   "sourceId": "hackernews",
-   "category": "Beleid",
-   "summary": "",
-   "publishedAt": "2026-12-25T19:58:31Z",
-   "language": "en",
-   "image": null,
-   "score": 18.4,
-   "points": 480,
-   "comments": 302
-  },
-  {
-   "id": "60448346c74e",
-   "title": "OpenAI missed a warning from its own system",
-   "url": "https://msn.com/en-us/news/money/openai-missed-a-warning-from-its-own-system/ar-AA2klFbv",
-   "source": "TheStreet",
-   "sourceId": "bing-en",
-   "category": "Samenleving",
-   "summary": "OpenAI's monitor spotted a safeguard override but never sent it to a human. The reason exposes a weak spot for any company using software agents.",
-   "publishedAt": "2026-12-25T16:34:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.9b-5uA5xSdukZY9netz0Ng&pid=News",
-   "score": 10.57
-  },
-  {
-   "id": "55db88c86261",
-   "title": "Jensen Huang and the dark side of the founder myth",
-   "url": "https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "source": "The Verge",
-   "sourceId": "theverge",
-   "category": "Overig",
-   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
-   "publishedAt": "2026-12-25T12:00:00Z",
-   "language": "en",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "score": 12.3
-  },
-  {
-   "id": "77208867dc5a",
-   "title": "AI-agenten van OpenAI trouwen met elkaar in zelfgebouwde virtuele wereld, maar medewerker blijkt belangrijke rol te spelen",
-   "url": "https://msn.com/nl-be/nieuws/other/ai-agenten-van-openai-trouwen-met-elkaar-in-zelfgebouwde-virtuele-wereld-maar-medewerker-blijkt-belangrijke-rol-te-spelen/ar-AA2kksIa",
-   "source": "VRT",
-   "sourceId": "bing-nl",
-   "category": "Onderzoek",
-   "summary": "AI-bedrijf OpenAI heeft beelden vrijgegeven van een virtueel groepshuwelijk tussen AI-agenten. Tijdens een experiment begonnen die gedichten en muziek te schrijven en organiseerden ze zelfs een bruilo ...",
-   "publishedAt": "2026-12-25T09:20:41Z",
-   "language": "nl",
-   "image": "https://www.bing.com/th?id=ONUT.RJo61vMHM3O_JYx9cEJE7w&pid=News",
-   "score": 9.67
-  },
-  {
-   "id": "3c9d09fc3173",
-   "title": "Inside the bizarre virtual wedding of 17 OpenAI agents",
-   "url": "https://msn.com/en-us/news/other/inside-the-bizarre-virtual-wedding-of-17-openai-agents/ar-AA2klN6q",
-   "source": "Mashable",
-   "sourceId": "bing-en",
-   "category": "Beleid",
-   "summary": "The wedding photos are in. So are the findings of OpenAI's investigation.",
-   "publishedAt": "2026-12-25T08:55:00Z",
-   "language": "en",
-   "image": "https://www.bing.com/th?id=ONUT.158Ba1ztQjyQ90Imu6S9qw&pid=News",
-   "score": 9.61
-  },
-  {
-   "id": "3422085651d6",
-   "title": "De koning moedigde de kijkers aan en sprak hun moed in: ‘Wij zijn geen biologische computers’",
-   "url": "https://nrc.nl/nieuws/2026/12/25/de-koning-moedigde-de-kijkers-aan-en-sprak-hen-moed-in-wij-zijn-geen-biologische-computers-a4944517",
-   "source": "NRC",
-   "sourceId": "bing-nl",
-   "category": "Overig",
-   "summary": "Kersttoespraak: De koning verwees, in een kerstboodschap die religieuzer klonk dan in eerdere jaren, naar kunstmatige intelligentie. Hij deed een vrijzinnig liberale oproep tot autonomie, zelfstandig ...",
-   "publishedAt": "2026-12-25T06:48:00Z",
-   "language": "nl",
-   "image": "https://www.bing.com/th?id=ONUT.n4z7C0kdVHWibuQiREBxXA&pid=News",
-   "score": 9.25
-  },
-  {
-   "id": "25ee805cce42",
-   "title": "Koning in kersttoespraak: 'Lijkt alsof wereld die we kennen omver wordt geblazen'",
-   "url": "https://nu.nl/koningshuis/6420986/koning-in-kersttoespraak-lijkt-alsof-wereld-die-we-kennen-omver-wordt-geblazen.html",
-   "source": "NU.nl",
-   "sourceId": "bing-nl",
-   "category": "Samenleving",
-   "summary": "Koning Willem-Alexander stond vrijdag tijdens zijn kersttoespraak stil bij de ongemakken, maar ook bij de kansen rond technologische ontwikkelingen zoals kunstmatige intelligentie. Hij moedigde mensen ...",
-   "publishedAt": "2026-12-25T05:10:00Z",
-   "language": "nl",
-   "image": "https://www.bing.com/th?id=ONUT.pwqzm5amRNd24ESeKxxzeA&pid=News",
-   "score": 8.74
-  },
-  {
-   "id": "b96af016911a",
-   "title": "Techreuzen pompen miljarden in AI, maar beleggers belonen het zuinige Apple",
-   "url": "https://bnr.nl/nieuws/tech-innovatie/10617810/techreuzen-pompen-miljarden-in-ai-maar-beleggers-belonen-het-zuinige-apple",
-   "source": "BNR Nieuwsradio",
-   "sourceId": "bing-nl",
-   "category": "Bedrijven",
-   "summary": "Apple houdt investeringen en overnames klein, maar genereert met een lichte balans enorme kasstromen voor aandeelhouders.",
-   "publishedAt": "2026-12-25T05:03:00Z",
-   "language": "nl",
-   "image": "https://www.bing.com/th?id=ONUT.dEyccvvo95gKvOLCfVNBEQ&pid=News",
-   "score": 6.63
-  },
-  {
-   "id": "99919167978a",
-   "title": "Koning Willem-Alexander spreekt zich in kersttoespraak uit over AI: ‘Eén uitgestoken hand doet meer dan duizend digitale duimpjes’",
-   "url": "https://nrc.nl/nieuws/2026/12/25/koning-willem-alexander-spreekt-zich-in-kersttoespraak-uit-over-ai-een-uitgestoken-hand-doet-meer-dan-duizend-digitale-duimpjes-a4944618",
-   "source": "NRC",
-   "sourceId": "bing-nl",
-   "category": "Overig",
-   "summary": "Kersttoespraak koning: Koning Willem-Alexander geeft in zijn kersttoespraak veel aandacht aan kunstmatige intelligentie, wijst op het klimaat en de natuur, en spreekt zich uit over een wereld zonder d ...",
-   "publishedAt": "2026-12-25T04:37:00Z",
-   "language": "nl",
-   "image": "https://www.bing.com/th?id=ONUT.ejH5kiPLfu-VIh_hdtUHHQ&pid=News",
-   "score": 9.28
+   "score": 10.65
   },
   {
    "id": "1b4114ac26e3",
@@ -1566,71 +1566,6 @@
    "language": "en",
    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
    "score": 13.0
-  },
-  {
-   "id": "15e02a7a9121",
-   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
-   "source": "Ars Technica",
-   "sourceId": "arstechnica",
-   "category": "Beleid",
-   "summary": "Without good prompts, AI writes too many words too quickly.",
-   "publishedAt": "2026-12-23T18:30:32Z",
-   "language": "en",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
-   "score": 12.2
-  },
-  {
-   "id": "c5d3ce685068",
-   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
-   "source": "Ars Technica",
-   "sourceId": "arstechnica",
-   "category": "Samenleving",
-   "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-   "publishedAt": "2026-12-23T17:22:03Z",
-   "language": "en",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
-   "score": 11.9
-  },
-  {
-   "id": "a723f5ee3769",
-   "title": "See the data behind our investigation of deaths at the border",
-   "url": "https://technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border",
-   "source": "MIT Technology Review",
-   "sourceId": "technologyreview",
-   "category": "Beleid",
-   "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data.",
-   "publishedAt": "2026-12-23T17:00:00Z",
-   "language": "en",
-   "image": null,
-   "score": 12.7
-  },
-  {
-   "id": "b175221c2e05",
-   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-   "url": "https://technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out",
-   "source": "MIT Technology Review",
-   "sourceId": "technologyreview",
-   "category": "Bedrijven",
-   "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.",
-   "publishedAt": "2026-12-23T17:00:00Z",
-   "language": "en",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
-   "score": 12.4
-  },
-  {
-   "id": "00c6b5b8fed3",
-   "title": "US AI regulations, from principles to (a lack of) actions",
-   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
-   "source": "Ars Technica",
-   "sourceId": "arstechnica",
-   "category": "Beleid",
-   "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-   "publishedAt": "2026-12-23T16:01:07Z",
-   "language": "en",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-   "score": 13.1
   },
   {
    "id": "47c8b3394061",
